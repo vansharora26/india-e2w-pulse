@@ -1,11 +1,11 @@
 check,status,detail,run_at
-No missing months,PASS,69 months from Apr 2021 to 2026-12,2026-12-08T14:26+05:30
-Data is current,PASS,"latest complete month 2026-11, expected 2026-11",2026-12-08T14:26+05:30
-Latest month within 0.5x–2.5x of last year,PASS,"2026-11: 224,335 vs 124,915 (1.80x)",2026-12-08T14:26+05:30
-Penetration between 0.2% and 35% every month,PASS,all months,2026-12-08T14:26+05:30
-Maker totals match monthly totals (±1%),PASS,all months,2026-12-08T14:26+05:30
-Unmapped makers under 5% of the latest month,PASS,0.9% in 2026-11,2026-12-08T14:26+05:30
-States and UTs present (latest FY),PASS,36 in FY27,2026-12-08T14:26+05:30
-History stable vs previous pull (older months ±2%),PASS,months before 2026-06 unchanged within 2%,2026-12-08T14:26+05:30
-States add up to All India (±1%),PASS,all months,2026-12-08T14:26+05:30
-Makers add up to each state (±3%),PASS,1233 of 1233 state-months match,2026-12-08T14:26+05:30
+No missing months,PASS,69 months from Apr 2021 to 2026-12,2026-12-09T09:15+05:30
+Data is current,PASS,"latest complete month 2026-11, expected 2026-11",2026-12-09T09:15+05:30
+Latest month within 0.5x–2.5x of last year,PASS,"2026-11: 224,406 vs 124,915 (1.80x)",2026-12-09T09:15+05:30
+Penetration between 0.2% and 35% every month,PASS,all months,2026-12-09T09:15+05:30
+Maker totals match monthly totals (±1%),PASS,all months,2026-12-09T09:15+05:30
+Unmapped makers under 5% of the latest month,PASS,0.9% in 2026-11,2026-12-09T09:15+05:30
+States and UTs present (latest FY),PASS,36 in FY27,2026-12-09T09:15+05:30
+History stable vs previous pull (older months ±2%),PASS,months before 2026-06 unchanged within 2%,2026-12-09T09:15+05:30
+States add up to All India (±1%),PASS,all months,2026-12-09T09:15+05:30
+Makers add up to each state (±3%),PASS,1233 of 1233 state-months match,2026-12-09T09:15+05:30
