@@ -18,7 +18,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-04,FY22,Kerala,380,57654,0
 2021-04,FY22,Ladakh,0,3,0
 2021-04,FY22,Lakshadweep,0,45,0
-2021-04,FY22,Madhya Pradesh,126,29506,0
+2021-04,FY22,Madhya Pradesh,126,29505,0
 2021-04,FY22,Maharashtra,428,45566,0
 2021-04,FY22,Manipur,2,3052,0
 2021-04,FY22,Meghalaya,0,1188,0
@@ -82,7 +82,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-06,FY22,Delhi,205,22166,0
 2021-06,FY22,Goa,18,1533,0
 2021-06,FY22,Gujarat,207,59133,0
-2021-06,FY22,Haryana,74,31925,0
+2021-06,FY22,Haryana,74,31924,0
 2021-06,FY22,Himachal Pradesh,25,5102,0
 2021-06,FY22,Jammu and Kashmir,87,8681,0
 2021-06,FY22,Jharkhand,42,33532,0
@@ -111,18 +111,18 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-07,FY22,Andhra Pradesh,827,59259,0
 2021-07,FY22,Arunachal Pradesh,0,994,0
 2021-07,FY22,Assam,22,22515,0
-2021-07,FY22,Bihar,189,70574,0
+2021-07,FY22,Bihar,189,70575,0
 2021-07,FY22,Chandigarh,11,1285,0
 2021-07,FY22,Chhattisgarh,253,30633,0
 2021-07,FY22,Dadra & Nagar Haveli and Daman & Diu,3,703,0
 2021-07,FY22,Delhi,817,24939,0
 2021-07,FY22,Goa,64,1691,0
-2021-07,FY22,Gujarat,358,68673,0
+2021-07,FY22,Gujarat,358,68672,0
 2021-07,FY22,Haryana,134,24471,0
 2021-07,FY22,Himachal Pradesh,18,6557,0
 2021-07,FY22,Jammu and Kashmir,203,10108,0
 2021-07,FY22,Jharkhand,108,29518,0
-2021-07,FY22,Karnataka,3385,85466,0
+2021-07,FY22,Karnataka,3385,85465,0
 2021-07,FY22,Kerala,456,41512,0
 2021-07,FY22,Ladakh,0,52,0
 2021-07,FY22,Lakshadweep,0,20,0
@@ -137,33 +137,33 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-07,FY22,Punjab,319,27260,0
 2021-07,FY22,Rajasthan,1378,67344,0
 2021-07,FY22,Sikkim,0,458,0
-2021-07,FY22,Tamil Nadu,2801,122814,0
+2021-07,FY22,Tamil Nadu,2801,122813,0
 2021-07,FY22,Telangana,760,56544,0
 2021-07,FY22,Tripura,0,2209,0
 2021-07,FY22,Uttar Pradesh,303,215248,0
 2021-07,FY22,Uttarakhand,75,12261,0
-2021-07,FY22,West Bengal,36,76684,0
+2021-07,FY22,West Bengal,36,76685,0
 2021-08,FY22,Andaman & Nicobar Islands,0,403,0
 2021-08,FY22,Andhra Pradesh,679,59271,0
 2021-08,FY22,Arunachal Pradesh,0,1128,0
 2021-08,FY22,Assam,26,25082,0
 2021-08,FY22,Bihar,191,54641,0
 2021-08,FY22,Chandigarh,19,1382,0
-2021-08,FY22,Chhattisgarh,239,27494,0
+2021-08,FY22,Chhattisgarh,239,27495,0
 2021-08,FY22,Dadra & Nagar Haveli and Daman & Diu,2,581,0
 2021-08,FY22,Delhi,995,26062,0
 2021-08,FY22,Goa,22,2319,0
 2021-08,FY22,Gujarat,584,54732,0
 2021-08,FY22,Haryana,441,30323,0
-2021-08,FY22,Himachal Pradesh,32,5436,0
-2021-08,FY22,Jammu and Kashmir,122,9978,0
+2021-08,FY22,Himachal Pradesh,32,5437,0
+2021-08,FY22,Jammu and Kashmir,122,9977,0
 2021-08,FY22,Jharkhand,137,26579,0
 2021-08,FY22,Karnataka,3318,80297,0
 2021-08,FY22,Kerala,599,52535,0
 2021-08,FY22,Ladakh,0,30,0
 2021-08,FY22,Lakshadweep,0,14,0
 2021-08,FY22,Madhya Pradesh,457,67869,0
-2021-08,FY22,Maharashtra,2419,119229,0
+2021-08,FY22,Maharashtra,2419,119228,0
 2021-08,FY22,Manipur,0,1020,0
 2021-08,FY22,Meghalaya,0,1042,0
 2021-08,FY22,Mizoram,0,1056,0
@@ -178,11 +178,11 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-08,FY22,Tripura,0,2463,0
 2021-08,FY22,Uttar Pradesh,530,146780,0
 2021-08,FY22,Uttarakhand,114,11197,0
-2021-08,FY22,West Bengal,80,63630,0
+2021-08,FY22,West Bengal,80,63629,0
 2021-09,FY22,Andaman & Nicobar Islands,0,325,0
 2021-09,FY22,Andhra Pradesh,768,52445,0
 2021-09,FY22,Arunachal Pradesh,0,1271,0
-2021-09,FY22,Assam,37,24426,0
+2021-09,FY22,Assam,37,24425,0
 2021-09,FY22,Bihar,476,48033,0
 2021-09,FY22,Chandigarh,25,1162,0
 2021-09,FY22,Chhattisgarh,244,24784,0
@@ -194,7 +194,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-09,FY22,Himachal Pradesh,33,4984,0
 2021-09,FY22,Jammu and Kashmir,158,7529,0
 2021-09,FY22,Jharkhand,149,24544,0
-2021-09,FY22,Karnataka,3537,80801,0
+2021-09,FY22,Karnataka,3537,80802,0
 2021-09,FY22,Kerala,788,48287,0
 2021-09,FY22,Ladakh,0,27,0
 2021-09,FY22,Lakshadweep,0,27,0
@@ -203,11 +203,11 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-09,FY22,Manipur,0,3495,0
 2021-09,FY22,Meghalaya,0,1393,0
 2021-09,FY22,Mizoram,0,1468,0
-2021-09,FY22,Nagaland,1,580,0
+2021-09,FY22,Nagaland,1,581,0
 2021-09,FY22,Odisha,490,28364,0
 2021-09,FY22,Puducherry,48,3213,0
 2021-09,FY22,Punjab,487,24820,0
-2021-09,FY22,Rajasthan,1625,48525,0
+2021-09,FY22,Rajasthan,1625,48524,0
 2021-09,FY22,Sikkim,0,542,0
 2021-09,FY22,Tamil Nadu,2882,108568,0
 2021-09,FY22,Telangana,929,50603,0
@@ -225,7 +225,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-10,FY22,Dadra & Nagar Haveli and Daman & Diu,1,628,0
 2021-10,FY22,Delhi,995,26079,0
 2021-10,FY22,Goa,163,3916,0
-2021-10,FY22,Gujarat,1460,84843,0
+2021-10,FY22,Gujarat,1460,84844,0
 2021-10,FY22,Haryana,505,26861,0
 2021-10,FY22,Himachal Pradesh,29,4648,0
 2021-10,FY22,Jammu and Kashmir,199,8680,0
@@ -243,7 +243,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-10,FY22,Odisha,949,52721,0
 2021-10,FY22,Puducherry,31,2832,0
 2021-10,FY22,Punjab,416,29931,0
-2021-10,FY22,Rajasthan,1601,65641,0
+2021-10,FY22,Rajasthan,1601,65640,0
 2021-10,FY22,Sikkim,0,454,0
 2021-10,FY22,Tamil Nadu,2530,86187,0
 2021-10,FY22,Telangana,966,44043,0
@@ -302,7 +302,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-12,FY22,Himachal Pradesh,73,6058,0
 2021-12,FY22,Jammu and Kashmir,110,4090,0
 2021-12,FY22,Jharkhand,293,26078,0
-2021-12,FY22,Karnataka,4389,83272,0
+2021-12,FY22,Karnataka,4389,83271,0
 2021-12,FY22,Kerala,1109,44073,0
 2021-12,FY22,Ladakh,0,15,0
 2021-12,FY22,Lakshadweep,0,13,0
@@ -322,15 +322,15 @@ month,fy,state,e2w_units,total_2w_units,partial
 2021-12,FY22,Tripura,1,3582,0
 2021-12,FY22,Uttar Pradesh,1373,268774,0
 2021-12,FY22,Uttarakhand,229,12636,0
-2021-12,FY22,West Bengal,285,74004,0
+2021-12,FY22,West Bengal,285,74005,0
 2022-01,FY22,Andaman & Nicobar Islands,0,334,0
 2022-01,FY22,Andhra Pradesh,1687,60642,0
 2022-01,FY22,Arunachal Pradesh,0,953,0
-2022-01,FY22,Assam,92,26085,0
+2022-01,FY22,Assam,92,26084,0
 2022-01,FY22,Bihar,409,51394,0
 2022-01,FY22,Chandigarh,18,1289,0
 2022-01,FY22,Chhattisgarh,595,31987,0
-2022-01,FY22,Dadra & Nagar Haveli and Daman & Diu,6,756,0
+2022-01,FY22,Dadra & Nagar Haveli and Daman & Diu,6,755,0
 2022-01,FY22,Delhi,1762,24597,0
 2022-01,FY22,Goa,194,3014,0
 2022-01,FY22,Gujarat,2192,58121,0
@@ -343,8 +343,8 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-01,FY22,Ladakh,6,21,0
 2022-01,FY22,Lakshadweep,0,27,0
 2022-01,FY22,Madhya Pradesh,862,75058,0
-2022-01,FY22,Maharashtra,5138,137007,0
-2022-01,FY22,Manipur,5,3665,0
+2022-01,FY22,Maharashtra,5138,137008,0
+2022-01,FY22,Manipur,5,3666,0
 2022-01,FY22,Meghalaya,0,1115,0
 2022-01,FY22,Mizoram,0,1385,0
 2022-01,FY22,Nagaland,0,410,0
@@ -399,7 +399,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-03,FY22,Andhra Pradesh,3194,52198,0
 2022-03,FY22,Arunachal Pradesh,0,1111,0
 2022-03,FY22,Assam,179,29680,0
-2022-03,FY22,Bihar,1328,85173,0
+2022-03,FY22,Bihar,1328,85174,0
 2022-03,FY22,Chandigarh,55,1882,0
 2022-03,FY22,Chhattisgarh,958,31240,0
 2022-03,FY22,Dadra & Nagar Haveli and Daman & Diu,5,757,0
@@ -415,7 +415,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-03,FY22,Ladakh,0,49,0
 2022-03,FY22,Lakshadweep,0,13,0
 2022-03,FY22,Madhya Pradesh,1581,76264,0
-2022-03,FY22,Maharashtra,9685,130164,0
+2022-03,FY22,Maharashtra,9685,130163,0
 2022-03,FY22,Manipur,2,3515,0
 2022-03,FY22,Meghalaya,0,1687,0
 2022-03,FY22,Mizoram,0,1847,0
@@ -440,7 +440,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-04,FY23,Chhattisgarh,1397,30840,0
 2022-04,FY23,Dadra & Nagar Haveli and Daman & Diu,4,801,0
 2022-04,FY23,Delhi,2830,32206,0
-2022-04,FY23,Goa,377,3820,0
+2022-04,FY23,Goa,377,3821,0
 2022-04,FY23,Gujarat,6696,88680,0
 2022-04,FY23,Haryana,1215,30538,0
 2022-04,FY23,Himachal Pradesh,99,4624,0
@@ -462,7 +462,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-04,FY23,Rajasthan,3772,70515,0
 2022-04,FY23,Sikkim,0,454,0
 2022-04,FY23,Tamil Nadu,5423,107502,0
-2022-04,FY23,Telangana,2755,46072,0
+2022-04,FY23,Telangana,2755,46071,0
 2022-04,FY23,Tripura,20,2796,0
 2022-04,FY23,Uttar Pradesh,2402,225144,0
 2022-04,FY23,Uttarakhand,603,12991,0
@@ -470,7 +470,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-05,FY23,Andaman & Nicobar Islands,0,358,0
 2022-05,FY23,Andhra Pradesh,1633,49010,0
 2022-05,FY23,Arunachal Pradesh,0,1241,0
-2022-05,FY23,Assam,112,28733,0
+2022-05,FY23,Assam,112,28731,0
 2022-05,FY23,Bihar,458,113042,0
 2022-05,FY23,Chandigarh,44,1789,0
 2022-05,FY23,Chhattisgarh,833,28819,0
@@ -478,7 +478,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-05,FY23,Delhi,1756,28887,0
 2022-05,FY23,Goa,453,3339,0
 2022-05,FY23,Gujarat,4408,68633,0
-2022-05,FY23,Haryana,1181,31998,0
+2022-05,FY23,Haryana,1181,31997,0
 2022-05,FY23,Himachal Pradesh,73,5137,0
 2022-05,FY23,Jammu and Kashmir,124,9568,0
 2022-05,FY23,Jharkhand,431,39320,0
@@ -488,11 +488,11 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-05,FY23,Lakshadweep,0,17,0
 2022-05,FY23,Madhya Pradesh,1310,94606,0
 2022-05,FY23,Maharashtra,8913,123311,0
-2022-05,FY23,Manipur,2,2454,0
+2022-05,FY23,Manipur,2,2456,0
 2022-05,FY23,Meghalaya,0,1778,0
 2022-05,FY23,Mizoram,1,1638,0
 2022-05,FY23,Nagaland,1,512,0
-2022-05,FY23,Odisha,1716,38347,0
+2022-05,FY23,Odisha,1716,38348,0
 2022-05,FY23,Puducherry,65,3115,0
 2022-05,FY23,Punjab,493,30387,0
 2022-05,FY23,Rajasthan,3701,74152,0
@@ -554,7 +554,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-07,FY23,Himachal Pradesh,92,5385,0
 2022-07,FY23,Jammu and Kashmir,316,9343,0
 2022-07,FY23,Jharkhand,589,32126,0
-2022-07,FY23,Karnataka,5684,77719,0
+2022-07,FY23,Karnataka,5684,77720,0
 2022-07,FY23,Kerala,1966,37748,0
 2022-07,FY23,Ladakh,0,315,0
 2022-07,FY23,Lakshadweep,0,11,0
@@ -567,7 +567,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-07,FY23,Odisha,1816,32576,0
 2022-07,FY23,Puducherry,71,3295,0
 2022-07,FY23,Punjab,603,27083,0
-2022-07,FY23,Rajasthan,4574,63842,0
+2022-07,FY23,Rajasthan,4574,63844,0
 2022-07,FY23,Sikkim,0,408,0
 2022-07,FY23,Tamil Nadu,4179,103857,0
 2022-07,FY23,Telangana,2083,48061,0
@@ -615,7 +615,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-09,FY23,Andhra Pradesh,2241,52824,0
 2022-09,FY23,Arunachal Pradesh,0,1070,0
 2022-09,FY23,Assam,200,31712,0
-2022-09,FY23,Bihar,952,54377,0
+2022-09,FY23,Bihar,952,54378,0
 2022-09,FY23,Chandigarh,70,1928,0
 2022-09,FY23,Chhattisgarh,1189,23462,0
 2022-09,FY23,Dadra & Nagar Haveli and Daman & Diu,8,628,0
@@ -623,7 +623,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-09,FY23,Goa,401,4081,0
 2022-09,FY23,Gujarat,5335,77932,0
 2022-09,FY23,Haryana,847,25827,0
-2022-09,FY23,Himachal Pradesh,67,4106,0
+2022-09,FY23,Himachal Pradesh,67,4107,0
 2022-09,FY23,Jammu and Kashmir,220,8388,0
 2022-09,FY23,Jharkhand,498,23761,0
 2022-09,FY23,Karnataka,7615,88346,0
@@ -638,7 +638,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-09,FY23,Nagaland,0,590,0
 2022-09,FY23,Odisha,2196,36151,0
 2022-09,FY23,Puducherry,114,3768,0
-2022-09,FY23,Punjab,590,27412,0
+2022-09,FY23,Punjab,590,27411,0
 2022-09,FY23,Rajasthan,4678,53971,0
 2022-09,FY23,Sikkim,0,443,0
 2022-09,FY23,Tamil Nadu,5113,121831,0
@@ -672,9 +672,9 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-10,FY23,Meghalaya,5,1558,0
 2022-10,FY23,Mizoram,3,1636,0
 2022-10,FY23,Nagaland,0,375,0
-2022-10,FY23,Odisha,3695,72175,0
+2022-10,FY23,Odisha,3695,72174,0
 2022-10,FY23,Puducherry,180,3560,0
-2022-10,FY23,Punjab,708,37256,0
+2022-10,FY23,Punjab,708,37257,0
 2022-10,FY23,Rajasthan,9457,133621,0
 2022-10,FY23,Sikkim,0,370,0
 2022-10,FY23,Tamil Nadu,5529,111611,0
@@ -696,7 +696,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-11,FY23,Gujarat,8320,165868,0
 2022-11,FY23,Haryana,1370,58451,0
 2022-11,FY23,Himachal Pradesh,133,9187,0
-2022-11,FY23,Jammu and Kashmir,194,4666,0
+2022-11,FY23,Jammu and Kashmir,194,4665,0
 2022-11,FY23,Jharkhand,953,40242,0
 2022-11,FY23,Karnataka,9845,109981,0
 2022-11,FY23,Kerala,3702,40603,0
@@ -716,9 +716,9 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-11,FY23,Tamil Nadu,7256,120163,0
 2022-11,FY23,Telangana,3597,68947,0
 2022-11,FY23,Tripura,12,3430,0
-2022-11,FY23,Uttar Pradesh,2748,279229,0
+2022-11,FY23,Uttar Pradesh,2748,279230,0
 2022-11,FY23,Uttarakhand,839,25044,0
-2022-11,FY23,West Bengal,1210,100537,0
+2022-11,FY23,West Bengal,1210,100536,0
 2022-12,FY23,Andaman & Nicobar Islands,10,394,0
 2022-12,FY23,Andhra Pradesh,2732,47503,0
 2022-12,FY23,Arunachal Pradesh,1,926,0
@@ -729,13 +729,13 @@ month,fy,state,e2w_units,total_2w_units,partial
 2022-12,FY23,Dadra & Nagar Haveli and Daman & Diu,20,1109,0
 2022-12,FY23,Delhi,3822,21768,0
 2022-12,FY23,Goa,528,4987,0
-2022-12,FY23,Gujarat,7905,107145,0
+2022-12,FY23,Gujarat,7905,107144,0
 2022-12,FY23,Haryana,888,37557,0
 2022-12,FY23,Himachal Pradesh,99,6739,0
-2022-12,FY23,Jammu and Kashmir,150,3945,0
+2022-12,FY23,Jammu and Kashmir,150,3946,0
 2022-12,FY23,Jharkhand,654,27134,0
-2022-12,FY23,Karnataka,7749,75517,0
-2022-12,FY23,Kerala,4115,40480,0
+2022-12,FY23,Karnataka,7750,75518,0
+2022-12,FY23,Kerala,4115,40479,0
 2022-12,FY23,Ladakh,0,16,0
 2022-12,FY23,Lakshadweep,0,7,0
 2022-12,FY23,Madhya Pradesh,2333,65043,0
@@ -758,7 +758,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-01,FY23,Andaman & Nicobar Islands,0,374,0
 2023-01,FY23,Andhra Pradesh,2683,49626,0
 2023-01,FY23,Arunachal Pradesh,0,718,0
-2023-01,FY23,Assam,142,41881,0
+2023-01,FY23,Assam,142,41882,0
 2023-01,FY23,Bihar,989,64000,0
 2023-01,FY23,Chandigarh,173,1976,0
 2023-01,FY23,Chhattisgarh,1922,34999,0
@@ -780,7 +780,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-01,FY23,Meghalaya,4,1378,0
 2023-01,FY23,Mizoram,10,1600,0
 2023-01,FY23,Nagaland,0,433,0
-2023-01,FY23,Odisha,2532,47992,0
+2023-01,FY23,Odisha,2532,47993,0
 2023-01,FY23,Puducherry,196,4392,0
 2023-01,FY23,Punjab,591,33130,0
 2023-01,FY23,Rajasthan,4625,63128,0
@@ -879,7 +879,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-04,FY24,Jammu and Kashmir,212,6303,0
 2023-04,FY24,Jharkhand,682,36353,0
 2023-04,FY24,Karnataka,9729,92228,0
-2023-04,FY24,Kerala,4664,33030,0
+2023-04,FY24,Kerala,4664,33031,0
 2023-04,FY24,Ladakh,0,43,0
 2023-04,FY24,Lakshadweep,0,2,0
 2023-04,FY24,Madhya Pradesh,1967,65009,0
@@ -898,7 +898,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-04,FY24,Tripura,19,2452,0
 2023-04,FY24,Uttar Pradesh,3104,195703,0
 2023-04,FY24,Uttarakhand,524,12585,0
-2023-04,FY24,West Bengal,917,54218,0
+2023-04,FY24,West Bengal,917,54219,0
 2023-05,FY24,Andaman & Nicobar Islands,0,440,0
 2023-05,FY24,Andhra Pradesh,4396,54801,0
 2023-05,FY24,Arunachal Pradesh,1,1193,0
@@ -918,8 +918,8 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-05,FY24,Kerala,7395,41458,0
 2023-05,FY24,Ladakh,14,161,0
 2023-05,FY24,Lakshadweep,0,21,0
-2023-05,FY24,Madhya Pradesh,3972,97446,0
-2023-05,FY24,Maharashtra,20589,126756,0
+2023-05,FY24,Madhya Pradesh,3973,97447,0
+2023-05,FY24,Maharashtra,20588,126755,0
 2023-05,FY24,Manipur,10,576,0
 2023-05,FY24,Meghalaya,7,2015,0
 2023-05,FY24,Mizoram,15,1628,0
@@ -955,12 +955,12 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-06,FY24,Ladakh,2,210,0
 2023-06,FY24,Lakshadweep,0,8,0
 2023-06,FY24,Madhya Pradesh,1711,79862,0
-2023-06,FY24,Maharashtra,8454,119920,0
+2023-06,FY24,Maharashtra,8454,119921,0
 2023-06,FY24,Manipur,4,271,0
 2023-06,FY24,Meghalaya,1,1970,0
 2023-06,FY24,Mizoram,4,1794,0
 2023-06,FY24,Nagaland,0,653,0
-2023-06,FY24,Odisha,2131,43217,0
+2023-06,FY24,Odisha,2131,43216,0
 2023-06,FY24,Puducherry,140,3588,0
 2023-06,FY24,Punjab,536,30208,0
 2023-06,FY24,Rajasthan,3261,69725,0
@@ -968,7 +968,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-06,FY24,Tamil Nadu,4718,121674,0
 2023-06,FY24,Telangana,1821,48712,0
 2023-06,FY24,Tripura,8,2706,0
-2023-06,FY24,Uttar Pradesh,1969,220447,0
+2023-06,FY24,Uttar Pradesh,1969,220448,0
 2023-06,FY24,Uttarakhand,325,13384,0
 2023-06,FY24,West Bengal,464,64886,0
 2023-07,FY24,Andaman & Nicobar Islands,0,425,0
@@ -999,7 +999,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-07,FY24,Odisha,2805,38412,0
 2023-07,FY24,Puducherry,189,3909,0
 2023-07,FY24,Punjab,446,33586,0
-2023-07,FY24,Rajasthan,3763,76668,0
+2023-07,FY24,Rajasthan,3763,76669,0
 2023-07,FY24,Sikkim,0,421,0
 2023-07,FY24,Tamil Nadu,5839,119470,0
 2023-07,FY24,Telangana,2685,48720,0
@@ -1018,7 +1018,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-08,FY24,Delhi,2123,33357,0
 2023-08,FY24,Goa,694,4105,0
 2023-08,FY24,Gujarat,5754,87165,0
-2023-08,FY24,Haryana,403,38097,0
+2023-08,FY24,Haryana,403,38096,0
 2023-08,FY24,Himachal Pradesh,64,5350,0
 2023-08,FY24,Jammu and Kashmir,98,9755,0
 2023-08,FY24,Jharkhand,456,27961,0
@@ -1082,7 +1082,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-10,FY24,Andaman & Nicobar Islands,1,404,0
 2023-10,FY24,Andhra Pradesh,1759,66393,0
 2023-10,FY24,Arunachal Pradesh,0,1276,0
-2023-10,FY24,Assam,245,51371,0
+2023-10,FY24,Assam,245,51372,0
 2023-10,FY24,Bihar,824,65178,0
 2023-10,FY24,Chandigarh,157,1984,0
 2023-10,FY24,Chhattisgarh,2235,38823,0
@@ -1098,16 +1098,16 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-10,FY24,Kerala,5087,37381,0
 2023-10,FY24,Ladakh,0,34,0
 2023-10,FY24,Lakshadweep,0,11,0
-2023-10,FY24,Madhya Pradesh,3369,101226,0
+2023-10,FY24,Madhya Pradesh,3369,101227,0
 2023-10,FY24,Maharashtra,15783,167426,0
 2023-10,FY24,Manipur,6,1037,0
 2023-10,FY24,Meghalaya,1,1779,0
 2023-10,FY24,Mizoram,36,1966,0
 2023-10,FY24,Nagaland,0,471,0
-2023-10,FY24,Odisha,3972,71607,0
+2023-10,FY24,Odisha,3972,71606,0
 2023-10,FY24,Puducherry,197,3763,0
 2023-10,FY24,Punjab,761,34026,0
-2023-10,FY24,Rajasthan,4915,106287,0
+2023-10,FY24,Rajasthan,4915,106286,0
 2023-10,FY24,Sikkim,0,398,0
 2023-10,FY24,Tamil Nadu,6509,131702,0
 2023-10,FY24,Telangana,3061,49411,0
@@ -1125,12 +1125,12 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-11,FY24,Dadra & Nagar Haveli and Daman & Diu,15,1186,0
 2023-11,FY24,Delhi,3995,57221,0
 2023-11,FY24,Goa,986,6238,0
-2023-11,FY24,Gujarat,5424,152571,0
+2023-11,FY24,Gujarat,5424,152572,0
 2023-11,FY24,Haryana,567,42362,0
 2023-11,FY24,Himachal Pradesh,53,6140,0
-2023-11,FY24,Jammu and Kashmir,174,8763,0
+2023-11,FY24,Jammu and Kashmir,174,8762,0
 2023-11,FY24,Jharkhand,830,63818,0
-2023-11,FY24,Karnataka,14591,137919,0
+2023-11,FY24,Karnataka,14591,137918,0
 2023-11,FY24,Kerala,5421,37413,0
 2023-11,FY24,Ladakh,0,39,0
 2023-11,FY24,Lakshadweep,0,10,0
@@ -1150,7 +1150,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-11,FY24,Tripura,11,4892,0
 2023-11,FY24,Uttar Pradesh,5509,392985,0
 2023-11,FY24,Uttarakhand,626,24526,0
-2023-11,FY24,West Bengal,1007,97272,0
+2023-11,FY24,West Bengal,1007,97271,0
 2023-12,FY24,Andaman & Nicobar Islands,7,431,0
 2023-12,FY24,Andhra Pradesh,2376,60992,0
 2023-12,FY24,Arunachal Pradesh,2,1375,0
@@ -1165,8 +1165,8 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-12,FY24,Haryana,1020,60571,0
 2023-12,FY24,Himachal Pradesh,102,9993,0
 2023-12,FY24,Jammu and Kashmir,99,3668,0
-2023-12,FY24,Jharkhand,634,32722,0
-2023-12,FY24,Karnataka,10377,93058,0
+2023-12,FY24,Jharkhand,634,32721,0
+2023-12,FY24,Karnataka,10377,93060,0
 2023-12,FY24,Kerala,4912,36121,0
 2023-12,FY24,Ladakh,0,7,0
 2023-12,FY24,Lakshadweep,1,12,0
@@ -1178,7 +1178,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-12,FY24,Nagaland,0,420,0
 2023-12,FY24,Odisha,4383,48398,0
 2023-12,FY24,Puducherry,224,2836,0
-2023-12,FY24,Punjab,948,45516,0
+2023-12,FY24,Punjab,948,45515,0
 2023-12,FY24,Rajasthan,4673,100106,0
 2023-12,FY24,Sikkim,0,365,0
 2023-12,FY24,Tamil Nadu,5403,82767,0
@@ -1188,14 +1188,14 @@ month,fy,state,e2w_units,total_2w_units,partial
 2023-12,FY24,Uttarakhand,656,19337,0
 2023-12,FY24,West Bengal,2626,90112,0
 2024-01,FY24,Andaman & Nicobar Islands,2,487,0
-2024-01,FY24,Andhra Pradesh,2138,53819,0
+2024-01,FY24,Andhra Pradesh,2138,53818,0
 2024-01,FY24,Arunachal Pradesh,0,992,0
 2024-01,FY24,Assam,253,44341,0
 2024-01,FY24,Bihar,1289,71539,0
 2024-01,FY24,Chandigarh,118,1462,0
 2024-01,FY24,Chhattisgarh,2422,43134,0
 2024-01,FY24,Dadra & Nagar Haveli and Daman & Diu,31,866,0
-2024-01,FY24,Delhi,3151,38697,0
+2024-01,FY24,Delhi,3151,38696,0
 2024-01,FY24,Goa,836,5102,0
 2024-01,FY24,Gujarat,5424,91880,0
 2024-01,FY24,Haryana,1259,42790,0
@@ -1207,7 +1207,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-01,FY24,Ladakh,14,37,0
 2024-01,FY24,Lakshadweep,0,10,0
 2024-01,FY24,Madhya Pradesh,3775,92973,0
-2024-01,FY24,Maharashtra,16504,173415,0
+2024-01,FY24,Maharashtra,16504,173416,0
 2024-01,FY24,Manipur,7,1572,0
 2024-01,FY24,Meghalaya,26,1632,0
 2024-01,FY24,Mizoram,28,1873,0
@@ -1215,14 +1215,14 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-01,FY24,Odisha,3884,53516,0
 2024-01,FY24,Puducherry,310,5142,0
 2024-01,FY24,Punjab,821,33564,0
-2024-01,FY24,Rajasthan,4433,79045,0
+2024-01,FY24,Rajasthan,4434,79046,0
 2024-01,FY24,Sikkim,0,510,0
 2024-01,FY24,Tamil Nadu,7578,153742,0
 2024-01,FY24,Telangana,4509,61233,0
 2024-01,FY24,Tripura,3,3219,0
 2024-01,FY24,Uttar Pradesh,5792,184374,0
 2024-01,FY24,Uttarakhand,381,11674,0
-2024-01,FY24,West Bengal,1636,72384,0
+2024-01,FY24,West Bengal,1636,72385,0
 2024-02,FY24,Andaman & Nicobar Islands,5,476,0
 2024-02,FY24,Andhra Pradesh,2829,56832,0
 2024-02,FY24,Arunachal Pradesh,0,1118,0
@@ -1253,17 +1253,17 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-02,FY24,Punjab,1017,34402,0
 2024-02,FY24,Rajasthan,5145,81488,0
 2024-02,FY24,Sikkim,0,407,0
-2024-02,FY24,Tamil Nadu,8647,145152,0
+2024-02,FY24,Tamil Nadu,8647,145151,0
 2024-02,FY24,Telangana,6518,62656,0
 2024-02,FY24,Tripura,24,3323,0
-2024-02,FY24,Uttar Pradesh,6692,209150,0
+2024-02,FY24,Uttar Pradesh,6692,209151,0
 2024-02,FY24,Uttarakhand,584,13685,0
 2024-02,FY24,West Bengal,1341,74012,0
 2024-03,FY24,Andaman & Nicobar Islands,2,447,0
 2024-03,FY24,Andhra Pradesh,7061,69255,0
 2024-03,FY24,Arunachal Pradesh,0,1258,0
 2024-03,FY24,Assam,1267,42705,0
-2024-03,FY24,Bihar,2585,103088,0
+2024-03,FY24,Bihar,2585,103087,0
 2024-03,FY24,Chandigarh,216,1535,0
 2024-03,FY24,Chhattisgarh,3668,46267,0
 2024-03,FY24,Dadra & Nagar Haveli and Daman & Diu,25,778,0
@@ -1278,7 +1278,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-03,FY24,Kerala,8432,43356,0
 2024-03,FY24,Ladakh,0,13,0
 2024-03,FY24,Lakshadweep,0,22,0
-2024-03,FY24,Madhya Pradesh,6717,97183,0
+2024-03,FY24,Madhya Pradesh,6717,97182,0
 2024-03,FY24,Maharashtra,26959,152872,0
 2024-03,FY24,Manipur,13,1394,0
 2024-03,FY24,Meghalaya,4,2229,0
@@ -1341,13 +1341,13 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-05,FY25,Dadra & Nagar Haveli and Daman & Diu,20,1016,0
 2024-05,FY25,Delhi,2274,34354,0
 2024-05,FY25,Goa,787,3793,0
-2024-05,FY25,Gujarat,4657,92321,0
+2024-05,FY25,Gujarat,4657,92322,0
 2024-05,FY25,Haryana,1013,35750,0
 2024-05,FY25,Himachal Pradesh,110,6223,0
 2024-05,FY25,Jammu and Kashmir,74,7690,0
 2024-05,FY25,Jharkhand,741,37893,0
 2024-05,FY25,Karnataka,9819,113128,0
-2024-05,FY25,Kerala,4927,41807,0
+2024-05,FY25,Kerala,4928,41808,0
 2024-05,FY25,Ladakh,0,197,0
 2024-05,FY25,Lakshadweep,0,22,0
 2024-05,FY25,Madhya Pradesh,3606,96689,0
@@ -1359,7 +1359,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-05,FY25,Odisha,4708,52756,0
 2024-05,FY25,Puducherry,282,4542,0
 2024-05,FY25,Punjab,1259,35644,0
-2024-05,FY25,Rajasthan,4651,87790,0
+2024-05,FY25,Rajasthan,4651,87791,0
 2024-05,FY25,Sikkim,1,641,0
 2024-05,FY25,Tamil Nadu,7147,120000,0
 2024-05,FY25,Telangana,4128,58439,0
@@ -1394,7 +1394,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-06,FY25,Nagaland,0,399,0
 2024-06,FY25,Odisha,4087,48889,0
 2024-06,FY25,Puducherry,275,4169,0
-2024-06,FY25,Punjab,1087,28844,0
+2024-06,FY25,Punjab,1087,28845,0
 2024-06,FY25,Rajasthan,5105,78615,0
 2024-06,FY25,Sikkim,0,591,0
 2024-06,FY25,Tamil Nadu,8483,122278,0
@@ -1404,7 +1404,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-06,FY25,Uttarakhand,648,14337,0
 2024-06,FY25,West Bengal,1871,79232,0
 2024-07,FY25,Andaman & Nicobar Islands,3,536,0
-2024-07,FY25,Andhra Pradesh,4653,57411,0
+2024-07,FY25,Andhra Pradesh,4653,57412,0
 2024-07,FY25,Arunachal Pradesh,1,1570,0
 2024-07,FY25,Assam,327,27419,0
 2024-07,FY25,Bihar,1906,86698,0
@@ -1428,7 +1428,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-07,FY25,Meghalaya,39,2141,0
 2024-07,FY25,Mizoram,62,2029,0
 2024-07,FY25,Nagaland,3,514,0
-2024-07,FY25,Odisha,5413,46978,0
+2024-07,FY25,Odisha,5413,46977,0
 2024-07,FY25,Puducherry,424,4887,0
 2024-07,FY25,Punjab,1789,36568,0
 2024-07,FY25,Rajasthan,7617,88423,0
@@ -1490,7 +1490,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-09,FY25,Himachal Pradesh,115,5248,0
 2024-09,FY25,Jammu and Kashmir,263,6988,0
 2024-09,FY25,Jharkhand,849,26277,0
-2024-09,FY25,Karnataka,12762,98977,0
+2024-09,FY25,Karnataka,12762,98976,0
 2024-09,FY25,Kerala,7129,60024,0
 2024-09,FY25,Ladakh,4,79,0
 2024-09,FY25,Lakshadweep,1,14,0
@@ -1503,21 +1503,21 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-09,FY25,Odisha,3663,36455,0
 2024-09,FY25,Puducherry,372,4184,0
 2024-09,FY25,Punjab,1781,29251,0
-2024-09,FY25,Rajasthan,5169,62930,0
+2024-09,FY25,Rajasthan,5169,62931,0
 2024-09,FY25,Sikkim,0,466,0
 2024-09,FY25,Tamil Nadu,11137,123041,0
 2024-09,FY25,Telangana,5531,53257,0
 2024-09,FY25,Tripura,57,3039,0
 2024-09,FY25,Uttar Pradesh,7059,123050,0
 2024-09,FY25,Uttarakhand,971,13068,0
-2024-09,FY25,West Bengal,2117,71132,0
+2024-09,FY25,West Bengal,2117,71133,0
 2024-10,FY25,Andaman & Nicobar Islands,7,545,0
 2024-10,FY25,Andhra Pradesh,4433,88217,0
 2024-10,FY25,Arunachal Pradesh,4,1459,0
 2024-10,FY25,Assam,339,49267,0
 2024-10,FY25,Bihar,2516,87822,0
 2024-10,FY25,Chandigarh,240,3778,0
-2024-10,FY25,Chhattisgarh,5138,65421,0
+2024-10,FY25,Chhattisgarh,5138,65420,0
 2024-10,FY25,Dadra & Nagar Haveli and Daman & Diu,15,1184,0
 2024-10,FY25,Delhi,2129,57321,0
 2024-10,FY25,Goa,942,7241,0
@@ -1531,7 +1531,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-10,FY25,Ladakh,0,26,0
 2024-10,FY25,Lakshadweep,1,13,0
 2024-10,FY25,Madhya Pradesh,10610,145556,0
-2024-10,FY25,Maharashtra,28369,259291,0
+2024-10,FY25,Maharashtra,28369,259290,0
 2024-10,FY25,Manipur,8,2120,0
 2024-10,FY25,Meghalaya,13,2155,0
 2024-10,FY25,Mizoram,49,1812,0
@@ -1544,7 +1544,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-10,FY25,Tamil Nadu,10204,119364,0
 2024-10,FY25,Telangana,4754,60427,0
 2024-10,FY25,Tripura,36,5047,0
-2024-10,FY25,Uttar Pradesh,13632,259938,0
+2024-10,FY25,Uttar Pradesh,13632,259940,0
 2024-10,FY25,Uttarakhand,883,20280,0
 2024-10,FY25,West Bengal,2284,96604,0
 2024-11,FY25,Andaman & Nicobar Islands,5,434,0
@@ -1557,27 +1557,27 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-11,FY25,Dadra & Nagar Haveli and Daman & Diu,14,1501,0
 2024-11,FY25,Delhi,1846,61898,0
 2024-11,FY25,Goa,442,4786,0
-2024-11,FY25,Gujarat,4102,147051,0
+2024-11,FY25,Gujarat,4102,147052,0
 2024-11,FY25,Haryana,2173,85794,0
 2024-11,FY25,Himachal Pradesh,134,10558,0
 2024-11,FY25,Jammu and Kashmir,242,7839,0
 2024-11,FY25,Jharkhand,1227,64426,0
-2024-11,FY25,Karnataka,13994,138483,0
+2024-11,FY25,Karnataka,13995,138484,0
 2024-11,FY25,Kerala,5874,40433,0
 2024-11,FY25,Ladakh,0,51,0
 2024-11,FY25,Lakshadweep,0,8,0
 2024-11,FY25,Madhya Pradesh,9909,249113,0
 2024-11,FY25,Maharashtra,21022,268480,0
 2024-11,FY25,Manipur,3,1354,0
-2024-11,FY25,Meghalaya,33,1860,0
-2024-11,FY25,Mizoram,55,2089,0
+2024-11,FY25,Meghalaya,33,1859,0
+2024-11,FY25,Mizoram,55,2090,0
 2024-11,FY25,Nagaland,0,542,0
 2024-11,FY25,Odisha,5353,54537,0
 2024-11,FY25,Puducherry,334,3745,0
 2024-11,FY25,Punjab,2734,59461,0
 2024-11,FY25,Rajasthan,9456,246804,0
 2024-11,FY25,Sikkim,0,493,0
-2024-11,FY25,Tamil Nadu,11089,135783,0
+2024-11,FY25,Tamil Nadu,11088,135782,0
 2024-11,FY25,Telangana,6981,86552,0
 2024-11,FY25,Tripura,50,4052,0
 2024-11,FY25,Uttar Pradesh,13786,493398,0
@@ -1593,7 +1593,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-12,FY25,Dadra & Nagar Haveli and Daman & Diu,12,1158,0
 2024-12,FY25,Delhi,943,24030,0
 2024-12,FY25,Goa,518,4096,0
-2024-12,FY25,Gujarat,3388,86189,0
+2024-12,FY25,Gujarat,3388,86190,0
 2024-12,FY25,Haryana,1243,47068,0
 2024-12,FY25,Himachal Pradesh,116,10386,0
 2024-12,FY25,Jammu and Kashmir,111,3326,0
@@ -1603,7 +1603,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-12,FY25,Ladakh,0,10,0
 2024-12,FY25,Lakshadweep,1,5,0
 2024-12,FY25,Madhya Pradesh,4828,66917,0
-2024-12,FY25,Maharashtra,15055,164833,0
+2024-12,FY25,Maharashtra,15055,164832,0
 2024-12,FY25,Manipur,3,1569,0
 2024-12,FY25,Meghalaya,18,1052,0
 2024-12,FY25,Mizoram,40,1768,0
@@ -1611,12 +1611,12 @@ month,fy,state,e2w_units,total_2w_units,partial
 2024-12,FY25,Odisha,3038,38284,0
 2024-12,FY25,Puducherry,239,2689,0
 2024-12,FY25,Punjab,1936,53773,0
-2024-12,FY25,Rajasthan,4299,55717,0
+2024-12,FY25,Rajasthan,4299,55718,0
 2024-12,FY25,Sikkim,0,432,0
-2024-12,FY25,Tamil Nadu,7517,80176,0
+2024-12,FY25,Tamil Nadu,7517,80177,0
 2024-12,FY25,Telangana,4189,55002,0
 2024-12,FY25,Tripura,13,3127,0
-2024-12,FY25,Uttar Pradesh,7288,160670,0
+2024-12,FY25,Uttar Pradesh,7288,160669,0
 2024-12,FY25,Uttarakhand,736,14707,0
 2024-12,FY25,West Bengal,1646,81617,0
 2025-01,FY25,Andaman & Nicobar Islands,2,477,0
@@ -1634,7 +1634,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-01,FY25,Himachal Pradesh,104,6672,0
 2025-01,FY25,Jammu and Kashmir,178,4583,0
 2025-01,FY25,Jharkhand,962,35518,0
-2025-01,FY25,Karnataka,13855,115875,0
+2025-01,FY25,Karnataka,13855,115876,0
 2025-01,FY25,Kerala,6433,46122,0
 2025-01,FY25,Ladakh,0,29,0
 2025-01,FY25,Lakshadweep,1,35,0
@@ -1652,20 +1652,20 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-01,FY25,Tamil Nadu,11867,161024,0
 2025-01,FY25,Telangana,4092,57928,0
 2025-01,FY25,Tripura,32,2943,0
-2025-01,FY25,Uttar Pradesh,9020,201965,0
+2025-01,FY25,Uttar Pradesh,9020,201966,0
 2025-01,FY25,Uttarakhand,535,13576,0
 2025-01,FY25,West Bengal,1916,75397,0
 2025-02,FY25,Andaman & Nicobar Islands,1,434,0
 2025-02,FY25,Andhra Pradesh,3804,56710,0
 2025-02,FY25,Arunachal Pradesh,4,1130,0
 2025-02,FY25,Assam,182,35348,0
-2025-02,FY25,Bihar,1561,82034,0
+2025-02,FY25,Bihar,1561,82035,0
 2025-02,FY25,Chandigarh,107,1581,0
 2025-02,FY25,Chhattisgarh,1890,40973,0
 2025-02,FY25,Dadra & Nagar Haveli and Daman & Diu,10,964,0
 2025-02,FY25,Delhi,1840,28989,0
 2025-02,FY25,Goa,491,4262,0
-2025-02,FY25,Gujarat,3119,84126,0
+2025-02,FY25,Gujarat,3119,84127,0
 2025-02,FY25,Haryana,739,37425,0
 2025-02,FY25,Himachal Pradesh,90,5148,0
 2025-02,FY25,Jammu and Kashmir,112,5078,0
@@ -1675,7 +1675,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-02,FY25,Ladakh,0,15,0
 2025-02,FY25,Lakshadweep,0,90,0
 2025-02,FY25,Madhya Pradesh,5780,82232,0
-2025-02,FY25,Maharashtra,13044,138270,0
+2025-02,FY25,Maharashtra,13044,138268,0
 2025-02,FY25,Manipur,4,2167,0
 2025-02,FY25,Meghalaya,8,1598,0
 2025-02,FY25,Mizoram,94,1678,0
@@ -1699,7 +1699,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-03,FY25,Chandigarh,162,1761,0
 2025-03,FY25,Chhattisgarh,3136,46981,0
 2025-03,FY25,Dadra & Nagar Haveli and Daman & Diu,17,885,0
-2025-03,FY25,Delhi,2541,35860,0
+2025-03,FY25,Delhi,2541,35859,0
 2025-03,FY25,Goa,864,5207,0
 2025-03,FY25,Gujarat,5224,96141,0
 2025-03,FY25,Haryana,858,41058,0
@@ -1719,7 +1719,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-03,FY25,Odisha,6435,65196,0
 2025-03,FY25,Puducherry,336,4379,0
 2025-03,FY25,Punjab,3261,40418,0
-2025-03,FY25,Rajasthan,7956,79168,0
+2025-03,FY25,Rajasthan,7956,79169,0
 2025-03,FY25,Sikkim,0,356,0
 2025-03,FY25,Tamil Nadu,11974,121198,0
 2025-03,FY25,Telangana,6995,54824,0
@@ -1779,7 +1779,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-05,FY26,Jammu and Kashmir,248,8623,0
 2025-05,FY26,Jharkhand,1001,47143,0
 2025-05,FY26,Karnataka,13354,107241,0
-2025-05,FY26,Kerala,6851,45258,0
+2025-05,FY26,Kerala,6852,45259,0
 2025-05,FY26,Ladakh,0,28,0
 2025-05,FY26,Lakshadweep,3,70,0
 2025-05,FY26,Madhya Pradesh,6869,108269,0
@@ -1790,7 +1790,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-05,FY26,Nagaland,1,676,0
 2025-05,FY26,Odisha,5531,55264,0
 2025-05,FY26,Puducherry,293,4556,0
-2025-05,FY26,Punjab,2383,38254,0
+2025-05,FY26,Punjab,2383,38255,0
 2025-05,FY26,Rajasthan,6265,82096,0
 2025-05,FY26,Sikkim,0,549,0
 2025-05,FY26,Tamil Nadu,9598,113806,0
@@ -1896,7 +1896,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-08,FY26,Meghalaya,30,2133,0
 2025-08,FY26,Mizoram,28,1901,0
 2025-08,FY26,Nagaland,0,519,0
-2025-08,FY26,Odisha,4862,44224,0
+2025-08,FY26,Odisha,4862,44225,0
 2025-08,FY26,Puducherry,272,4180,0
 2025-08,FY26,Punjab,1968,36505,0
 2025-08,FY26,Rajasthan,6305,78814,0
@@ -1904,7 +1904,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-08,FY26,Tamil Nadu,10874,131249,0
 2025-08,FY26,Telangana,4540,51295,0
 2025-08,FY26,Tripura,40,2377,0
-2025-08,FY26,Uttar Pradesh,8717,155333,0
+2025-08,FY26,Uttar Pradesh,8717,155334,0
 2025-08,FY26,Uttarakhand,777,13507,0
 2025-08,FY26,West Bengal,1952,60575,0
 2025-09,FY26,Andaman & Nicobar Islands,5,483,0
@@ -1935,7 +1935,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-09,FY26,Odisha,5846,57261,0
 2025-09,FY26,Puducherry,312,4082,0
 2025-09,FY26,Punjab,1778,31067,0
-2025-09,FY26,Rajasthan,6218,73454,0
+2025-09,FY26,Rajasthan,6218,73455,0
 2025-09,FY26,Sikkim,0,525,0
 2025-09,FY26,Tamil Nadu,11615,119721,0
 2025-09,FY26,Telangana,4821,48155,0
@@ -1953,7 +1953,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-10,FY26,Dadra & Nagar Haveli and Daman & Diu,11,1104,0
 2025-10,FY26,Delhi,4439,83336,0
 2025-10,FY26,Goa,823,7862,0
-2025-10,FY26,Gujarat,6610,256245,0
+2025-10,FY26,Gujarat,6610,256248,0
 2025-10,FY26,Haryana,1610,97367,0
 2025-10,FY26,Himachal Pradesh,84,6860,0
 2025-10,FY26,Jammu and Kashmir,266,15894,0
@@ -1962,13 +1962,13 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-10,FY26,Kerala,6780,62868,0
 2025-10,FY26,Ladakh,0,49,0
 2025-10,FY26,Lakshadweep,0,34,0
-2025-10,FY26,Madhya Pradesh,14184,266938,0
+2025-10,FY26,Madhya Pradesh,14184,266939,0
 2025-10,FY26,Maharashtra,25147,325783,0
 2025-10,FY26,Manipur,44,2811,0
 2025-10,FY26,Meghalaya,19,2965,0
 2025-10,FY26,Mizoram,71,2091,0
 2025-10,FY26,Nagaland,2,275,0
-2025-10,FY26,Odisha,7753,114876,0
+2025-10,FY26,Odisha,7754,114877,0
 2025-10,FY26,Puducherry,312,5812,0
 2025-10,FY26,Punjab,3016,66836,0
 2025-10,FY26,Rajasthan,11365,232896,0
@@ -1989,11 +1989,11 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-11,FY26,Dadra & Nagar Haveli and Daman & Diu,19,2499,0
 2025-11,FY26,Delhi,3001,64818,0
 2025-11,FY26,Goa,561,5478,0
-2025-11,FY26,Gujarat,5102,172356,0
+2025-11,FY26,Gujarat,5102,172359,0
 2025-11,FY26,Haryana,993,90308,0
 2025-11,FY26,Himachal Pradesh,93,16887,0
 2025-11,FY26,Jammu and Kashmir,161,7214,0
-2025-11,FY26,Jharkhand,999,54251,0
+2025-11,FY26,Jharkhand,999,54249,0
 2025-11,FY26,Karnataka,14864,129141,0
 2025-11,FY26,Kerala,6501,49041,0
 2025-11,FY26,Ladakh,0,33,0
@@ -2004,7 +2004,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-11,FY26,Meghalaya,21,2295,0
 2025-11,FY26,Mizoram,76,1813,0
 2025-11,FY26,Nagaland,3,787,0
-2025-11,FY26,Odisha,6244,57385,0
+2025-11,FY26,Odisha,6244,57384,0
 2025-11,FY26,Puducherry,349,4540,0
 2025-11,FY26,Punjab,2285,98645,0
 2025-11,FY26,Rajasthan,7520,201806,0
@@ -2012,9 +2012,9 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-11,FY26,Tamil Nadu,12582,156716,0
 2025-11,FY26,Telangana,6930,84910,0
 2025-11,FY26,Tripura,69,3780,0
-2025-11,FY26,Uttar Pradesh,13597,457092,0
+2025-11,FY26,Uttar Pradesh,13597,457093,0
 2025-11,FY26,Uttarakhand,1018,34314,0
-2025-11,FY26,West Bengal,1984,113984,0
+2025-11,FY26,West Bengal,1984,113985,0
 2025-12,FY26,Andaman & Nicobar Islands,1,623,0
 2025-12,FY26,Andhra Pradesh,4011,46421,0
 2025-12,FY26,Arunachal Pradesh,5,1234,0
@@ -2025,7 +2025,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-12,FY26,Dadra & Nagar Haveli and Daman & Diu,23,1713,0
 2025-12,FY26,Delhi,2493,30893,0
 2025-12,FY26,Goa,490,5136,0
-2025-12,FY26,Gujarat,4315,103475,0
+2025-12,FY26,Gujarat,4315,103474,0
 2025-12,FY26,Haryana,790,34078,0
 2025-12,FY26,Himachal Pradesh,111,9957,0
 2025-12,FY26,Jammu and Kashmir,164,4735,0
@@ -2042,7 +2042,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-12,FY26,Nagaland,0,459,0
 2025-12,FY26,Odisha,7139,54193,0
 2025-12,FY26,Puducherry,345,4192,0
-2025-12,FY26,Punjab,1922,43245,0
+2025-12,FY26,Punjab,1922,43246,0
 2025-12,FY26,Rajasthan,5266,57902,0
 2025-12,FY26,Sikkim,0,453,0
 2025-12,FY26,Tamil Nadu,13331,125678,0
@@ -2050,7 +2050,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2025-12,FY26,Tripura,35,3123,0
 2025-12,FY26,Uttar Pradesh,7585,152460,0
 2025-12,FY26,Uttarakhand,667,12615,0
-2025-12,FY26,West Bengal,2057,85032,0
+2025-12,FY26,West Bengal,2057,85033,0
 2026-01,FY26,Andaman & Nicobar Islands,2,730,0
 2026-01,FY26,Andhra Pradesh,4175,53062,0
 2026-01,FY26,Arunachal Pradesh,4,1392,0
@@ -2063,14 +2063,14 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-01,FY26,Goa,618,5295,0
 2026-01,FY26,Gujarat,5532,133822,0
 2026-01,FY26,Haryana,919,53979,0
-2026-01,FY26,Himachal Pradesh,82,7284,0
+2026-01,FY26,Himachal Pradesh,82,7283,0
 2026-01,FY26,Jammu and Kashmir,170,4990,0
-2026-01,FY26,Jharkhand,901,44206,0
+2026-01,FY26,Jharkhand,900,44205,0
 2026-01,FY26,Karnataka,16921,133367,0
 2026-01,FY26,Kerala,7687,57636,0
 2026-01,FY26,Ladakh,0,18,0
 2026-01,FY26,Lakshadweep,2,88,0
-2026-01,FY26,Madhya Pradesh,11195,112321,0
+2026-01,FY26,Madhya Pradesh,11195,112322,0
 2026-01,FY26,Maharashtra,20264,233479,0
 2026-01,FY26,Manipur,28,2524,0
 2026-01,FY26,Meghalaya,13,2002,0
@@ -2081,9 +2081,9 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-01,FY26,Punjab,2135,51726,0
 2026-01,FY26,Rajasthan,6569,94866,0
 2026-01,FY26,Sikkim,0,672,0
-2026-01,FY26,Tamil Nadu,15828,202997,0
+2026-01,FY26,Tamil Nadu,15828,202998,0
 2026-01,FY26,Telangana,5623,61420,0
-2026-01,FY26,Tripura,38,3018,0
+2026-01,FY26,Tripura,38,3017,0
 2026-01,FY26,Uttar Pradesh,10462,246185,0
 2026-01,FY26,Uttarakhand,642,17367,0
 2026-01,FY26,West Bengal,1932,83132,0
@@ -2097,7 +2097,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-02,FY26,Dadra & Nagar Haveli and Daman & Diu,21,1374,0
 2026-02,FY26,Delhi,2542,41371,0
 2026-02,FY26,Goa,613,5208,0
-2026-02,FY26,Gujarat,5042,117408,0
+2026-02,FY26,Gujarat,5042,117407,0
 2026-02,FY26,Haryana,740,42126,0
 2026-02,FY26,Himachal Pradesh,75,6080,0
 2026-02,FY26,Jammu and Kashmir,224,7815,0
@@ -2106,8 +2106,8 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-02,FY26,Kerala,7620,54112,0
 2026-02,FY26,Ladakh,0,34,0
 2026-02,FY26,Lakshadweep,10,141,0
-2026-02,FY26,Madhya Pradesh,10421,102485,0
-2026-02,FY26,Maharashtra,16493,192285,0
+2026-02,FY26,Madhya Pradesh,10421,102486,0
+2026-02,FY26,Maharashtra,16493,192286,0
 2026-02,FY26,Manipur,32,2722,0
 2026-02,FY26,Meghalaya,6,1960,0
 2026-02,FY26,Mizoram,82,1902,0
@@ -2115,43 +2115,43 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-02,FY26,Odisha,6840,68686,0
 2026-02,FY26,Puducherry,425,5646,0
 2026-02,FY26,Punjab,1860,42902,0
-2026-02,FY26,Rajasthan,5960,81432,0
+2026-02,FY26,Rajasthan,5960,81431,0
 2026-02,FY26,Sikkim,6,542,0
 2026-02,FY26,Tamil Nadu,15410,187665,0
 2026-02,FY26,Telangana,5525,57637,0
 2026-02,FY26,Tripura,28,2767,0
-2026-02,FY26,Uttar Pradesh,8530,241808,0
+2026-02,FY26,Uttar Pradesh,8530,241809,0
 2026-02,FY26,Uttarakhand,603,14853,0
 2026-02,FY26,West Bengal,2044,83529,0
 2026-03,FY26,Andaman & Nicobar Islands,8,756,0
 2026-03,FY26,Andhra Pradesh,8439,78761,0
 2026-03,FY26,Arunachal Pradesh,18,1246,0
-2026-03,FY26,Assam,488,40911,0
+2026-03,FY26,Assam,488,40910,0
 2026-03,FY26,Bihar,3783,115521,0
 2026-03,FY26,Chandigarh,164,2299,0
 2026-03,FY26,Chhattisgarh,4269,50114,0
 2026-03,FY26,Dadra & Nagar Haveli and Daman & Diu,18,950,0
 2026-03,FY26,Delhi,4126,47081,0
 2026-03,FY26,Goa,1265,6513,0
-2026-03,FY26,Gujarat,8705,134966,0
+2026-03,FY26,Gujarat,8705,134967,0
 2026-03,FY26,Haryana,1524,47748,0
 2026-03,FY26,Himachal Pradesh,111,6198,0
 2026-03,FY26,Jammu and Kashmir,470,10482,0
 2026-03,FY26,Jharkhand,1433,50386,0
-2026-03,FY26,Karnataka,25009,147124,0
+2026-03,FY26,Karnataka,25009,147125,0
 2026-03,FY26,Kerala,10404,59463,0
 2026-03,FY26,Ladakh,0,14,0
 2026-03,FY26,Lakshadweep,12,117,0
-2026-03,FY26,Madhya Pradesh,16401,116518,0
+2026-03,FY26,Madhya Pradesh,16401,116519,0
 2026-03,FY26,Maharashtra,33311,240760,0
 2026-03,FY26,Manipur,146,3014,0
-2026-03,FY26,Meghalaya,14,2045,0
+2026-03,FY26,Meghalaya,14,2046,0
 2026-03,FY26,Mizoram,140,2334,0
 2026-03,FY26,Nagaland,4,585,0
 2026-03,FY26,Odisha,12028,80111,0
 2026-03,FY26,Puducherry,895,6044,0
 2026-03,FY26,Punjab,3609,44399,0
-2026-03,FY26,Rajasthan,10629,107920,0
+2026-03,FY26,Rajasthan,10629,107921,0
 2026-03,FY26,Sikkim,0,616,0
 2026-03,FY26,Tamil Nadu,24572,177188,0
 2026-03,FY26,Telangana,6569,62476,0
@@ -2178,7 +2178,7 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-04,FY27,Kerala,8845,52988,0
 2026-04,FY27,Ladakh,0,37,0
 2026-04,FY27,Lakshadweep,6,92,0
-2026-04,FY27,Madhya Pradesh,9102,120259,0
+2026-04,FY27,Madhya Pradesh,9102,120261,0
 2026-04,FY27,Maharashtra,24473,220304,0
 2026-04,FY27,Manipur,33,2226,0
 2026-04,FY27,Meghalaya,25,2322,0
@@ -2192,26 +2192,26 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-04,FY27,Tamil Nadu,18902,162432,0
 2026-04,FY27,Telangana,7430,61734,0
 2026-04,FY27,Tripura,29,2743,0
-2026-04,FY27,Uttar Pradesh,12828,322225,0
+2026-04,FY27,Uttar Pradesh,12828,322226,0
 2026-04,FY27,Uttarakhand,979,18733,0
-2026-04,FY27,West Bengal,2432,89286,0
+2026-04,FY27,West Bengal,2432,89287,0
 2026-05,FY27,Andaman & Nicobar Islands,9,636,0
 2026-05,FY27,Andhra Pradesh,7448,62743,0
 2026-05,FY27,Arunachal Pradesh,4,1478,0
 2026-05,FY27,Assam,608,35244,0
 2026-05,FY27,Bihar,3778,118603,0
 2026-05,FY27,Chandigarh,187,2288,0
-2026-05,FY27,Chhattisgarh,3834,37359,0
+2026-05,FY27,Chhattisgarh,3834,37360,0
 2026-05,FY27,Dadra & Nagar Haveli and Daman & Diu,22,975,0
 2026-05,FY27,Delhi,5156,47226,0
 2026-05,FY27,Goa,692,4173,0
-2026-05,FY27,Gujarat,7627,109078,0
+2026-05,FY27,Gujarat,7627,109079,0
 2026-05,FY27,Haryana,1703,49151,0
 2026-05,FY27,Himachal Pradesh,115,6760,0
 2026-05,FY27,Jammu and Kashmir,375,10692,0
 2026-05,FY27,Jharkhand,1661,48539,0
 2026-05,FY27,Karnataka,21763,123531,0
-2026-05,FY27,Kerala,8971,56369,0
+2026-05,FY27,Kerala,8971,56370,0
 2026-05,FY27,Ladakh,0,157,0
 2026-05,FY27,Lakshadweep,17,122,0
 2026-05,FY27,Madhya Pradesh,10904,102725,0
@@ -2228,9 +2228,9 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-05,FY27,Tamil Nadu,17808,142384,0
 2026-05,FY27,Telangana,9599,65637,0
 2026-05,FY27,Tripura,55,2657,0
-2026-05,FY27,Uttar Pradesh,15763,318722,0
+2026-05,FY27,Uttar Pradesh,15763,318723,0
 2026-05,FY27,Uttarakhand,1187,17369,0
-2026-05,FY27,West Bengal,3439,95539,0
+2026-05,FY27,West Bengal,3439,95538,0
 2026-06,FY27,Andaman & Nicobar Islands,0,746,0
 2026-06,FY27,Andhra Pradesh,9200,71599,0
 2026-06,FY27,Arunachal Pradesh,2,1637,0
@@ -2245,15 +2245,15 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-06,FY27,Haryana,1597,47184,0
 2026-06,FY27,Himachal Pradesh,104,6287,0
 2026-06,FY27,Jammu and Kashmir,509,12645,0
-2026-06,FY27,Jharkhand,1710,44727,0
-2026-06,FY27,Karnataka,24365,133093,0
-2026-06,FY27,Kerala,10175,61435,0
+2026-06,FY27,Jharkhand,1710,44728,0
+2026-06,FY27,Karnataka,24366,133093,0
+2026-06,FY27,Kerala,10175,61436,0
 2026-06,FY27,Ladakh,1,144,0
 2026-06,FY27,Lakshadweep,9,57,0
 2026-06,FY27,Madhya Pradesh,12404,93010,0
 2026-06,FY27,Maharashtra,28344,188555,0
 2026-06,FY27,Manipur,75,2504,0
-2026-06,FY27,Meghalaya,5,2615,0
+2026-06,FY27,Meghalaya,5,2614,0
 2026-06,FY27,Mizoram,123,2441,0
 2026-06,FY27,Nagaland,0,672,0
 2026-06,FY27,Odisha,13166,64675,0
@@ -2264,9 +2264,9 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-06,FY27,Tamil Nadu,23936,185672,0
 2026-06,FY27,Telangana,8418,60782,0
 2026-06,FY27,Tripura,104,2852,0
-2026-06,FY27,Uttar Pradesh,15846,256823,0
+2026-06,FY27,Uttar Pradesh,15845,256824,0
 2026-06,FY27,Uttarakhand,1212,16117,0
-2026-06,FY27,West Bengal,4472,101313,0
+2026-06,FY27,West Bengal,4472,101312,0
 2026-07,FY27,Andaman & Nicobar Islands,27,837,0
 2026-07,FY27,Andhra Pradesh,9684,74761,0
 2026-07,FY27,Arunachal Pradesh,3,1631,0
@@ -2282,12 +2282,12 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-07,FY27,Himachal Pradesh,126,9154,0
 2026-07,FY27,Jammu and Kashmir,417,12388,0
 2026-07,FY27,Jharkhand,1800,40141,0
-2026-07,FY27,Karnataka,25782,131730,0
+2026-07,FY27,Karnataka,25782,131731,0
 2026-07,FY27,Kerala,10244,60679,0
 2026-07,FY27,Ladakh,0,187,0
 2026-07,FY27,Lakshadweep,6,56,0
-2026-07,FY27,Madhya Pradesh,14562,88450,0
-2026-07,FY27,Maharashtra,29066,195811,0
+2026-07,FY27,Madhya Pradesh,14562,88453,0
+2026-07,FY27,Maharashtra,29066,195810,0
 2026-07,FY27,Manipur,18,1150,0
 2026-07,FY27,Meghalaya,9,2343,0
 2026-07,FY27,Mizoram,160,2728,0
@@ -2316,18 +2316,18 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-08,FY27,Gujarat,8666,127181,0
 2026-08,FY27,Haryana,1382,52512,0
 2026-08,FY27,Himachal Pradesh,108,7289,0
-2026-08,FY27,Jammu and Kashmir,385,12643,0
+2026-08,FY27,Jammu and Kashmir,385,12642,0
 2026-08,FY27,Jharkhand,1621,37129,0
 2026-08,FY27,Karnataka,23543,133411,0
-2026-08,FY27,Kerala,11447,73060,0
+2026-08,FY27,Kerala,11447,73061,0
 2026-08,FY27,Ladakh,0,96,0
 2026-08,FY27,Lakshadweep,3,68,0
-2026-08,FY27,Madhya Pradesh,11650,85972,0
+2026-08,FY27,Madhya Pradesh,11651,85973,0
 2026-08,FY27,Maharashtra,24630,191437,0
 2026-08,FY27,Manipur,20,1716,0
 2026-08,FY27,Meghalaya,7,2290,0
 2026-08,FY27,Mizoram,114,2220,0
-2026-08,FY27,Nagaland,0,640,0
+2026-08,FY27,Nagaland,0,639,0
 2026-08,FY27,Odisha,12680,53926,0
 2026-08,FY27,Puducherry,593,5913,0
 2026-08,FY27,Punjab,2973,49564,0
@@ -2336,66 +2336,66 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-08,FY27,Tamil Nadu,20065,174130,0
 2026-08,FY27,Telangana,8716,62464,0
 2026-08,FY27,Tripura,56,2949,0
-2026-08,FY27,Uttar Pradesh,15309,195540,0
+2026-08,FY27,Uttar Pradesh,15309,195544,0
 2026-08,FY27,Uttarakhand,1016,17439,0
-2026-08,FY27,West Bengal,3548,66499,0
+2026-08,FY27,West Bengal,3548,66500,0
 2026-09,FY27,Andaman & Nicobar Islands,2,904,0
 2026-09,FY27,Andhra Pradesh,8188,61269,0
 2026-09,FY27,Arunachal Pradesh,4,1574,0
 2026-09,FY27,Assam,570,33114,0
 2026-09,FY27,Bihar,4903,79197,0
 2026-09,FY27,Chandigarh,95,2185,0
-2026-09,FY27,Chhattisgarh,3792,34365,0
-2026-09,FY27,Dadra & Nagar Haveli and Daman & Diu,19,1420,0
+2026-09,FY27,Chhattisgarh,3792,34366,0
+2026-09,FY27,Dadra & Nagar Haveli and Daman & Diu,19,1419,0
 2026-09,FY27,Delhi,8825,59189,0
 2026-09,FY27,Goa,1132,6487,0
 2026-09,FY27,Gujarat,9543,132228,0
-2026-09,FY27,Haryana,1845,57846,0
+2026-09,FY27,Haryana,1845,57845,0
 2026-09,FY27,Himachal Pradesh,121,7225,0
 2026-09,FY27,Jammu and Kashmir,419,11999,0
-2026-09,FY27,Jharkhand,1806,36963,0
-2026-09,FY27,Karnataka,25231,130479,0
-2026-09,FY27,Kerala,12198,80130,0
+2026-09,FY27,Jharkhand,1807,36964,0
+2026-09,FY27,Karnataka,25231,130481,0
+2026-09,FY27,Kerala,12198,80131,0
 2026-09,FY27,Ladakh,0,88,0
 2026-09,FY27,Lakshadweep,5,40,0
-2026-09,FY27,Madhya Pradesh,14991,92976,0
-2026-09,FY27,Maharashtra,31258,215207,0
+2026-09,FY27,Madhya Pradesh,14994,92978,0
+2026-09,FY27,Maharashtra,31258,215208,0
 2026-09,FY27,Manipur,16,1854,0
 2026-09,FY27,Meghalaya,6,2665,0
 2026-09,FY27,Mizoram,155,2348,0
 2026-09,FY27,Nagaland,0,678,0
-2026-09,FY27,Odisha,13337,58026,0
+2026-09,FY27,Odisha,13336,58025,0
 2026-09,FY27,Puducherry,560,5234,0
 2026-09,FY27,Punjab,3672,50959,0
 2026-09,FY27,Rajasthan,11916,95362,0
 2026-09,FY27,Sikkim,0,576,0
 2026-09,FY27,Tamil Nadu,22586,172920,0
 2026-09,FY27,Telangana,9316,66129,0
-2026-09,FY27,Tripura,63,3048,0
-2026-09,FY27,Uttar Pradesh,16895,194860,0
+2026-09,FY27,Tripura,63,3047,0
+2026-09,FY27,Uttar Pradesh,16895,194867,0
 2026-09,FY27,Uttarakhand,1167,18107,0
 2026-09,FY27,West Bengal,4331,86905,0
 2026-10,FY27,Andaman & Nicobar Islands,35,680,0
 2026-10,FY27,Andhra Pradesh,11044,116963,0
 2026-10,FY27,Arunachal Pradesh,0,1518,0
 2026-10,FY27,Assam,639,50704,0
-2026-10,FY27,Bihar,5040,93550,0
-2026-10,FY27,Chandigarh,103,2555,0
-2026-10,FY27,Chhattisgarh,4769,48950,0
+2026-10,FY27,Bihar,5040,93551,0
+2026-10,FY27,Chandigarh,103,2557,0
+2026-10,FY27,Chhattisgarh,4769,48953,0
 2026-10,FY27,Dadra & Nagar Haveli and Daman & Diu,40,1734,0
-2026-10,FY27,Delhi,8056,64474,0
+2026-10,FY27,Delhi,8056,64476,0
 2026-10,FY27,Goa,951,6585,0
 2026-10,FY27,Gujarat,11963,222199,0
 2026-10,FY27,Haryana,2149,70396,0
 2026-10,FY27,Himachal Pradesh,128,8035,0
 2026-10,FY27,Jammu and Kashmir,473,10551,0
 2026-10,FY27,Jharkhand,2230,49056,0
-2026-10,FY27,Karnataka,24619,160894,0
-2026-10,FY27,Kerala,9439,59218,0
+2026-10,FY27,Karnataka,24622,160910,0
+2026-10,FY27,Kerala,9440,59231,0
 2026-10,FY27,Ladakh,0,30,0
 2026-10,FY27,Lakshadweep,12,87,0
-2026-10,FY27,Madhya Pradesh,16654,131273,0
-2026-10,FY27,Maharashtra,33541,271505,0
+2026-10,FY27,Madhya Pradesh,16659,131349,0
+2026-10,FY27,Maharashtra,33541,271511,0
 2026-10,FY27,Manipur,68,2615,0
 2026-10,FY27,Meghalaya,5,3038,0
 2026-10,FY27,Mizoram,143,2438,0
@@ -2403,83 +2403,83 @@ month,fy,state,e2w_units,total_2w_units,partial
 2026-10,FY27,Odisha,16356,104577,0
 2026-10,FY27,Puducherry,527,5317,0
 2026-10,FY27,Punjab,3558,55439,0
-2026-10,FY27,Rajasthan,15990,137260,0
+2026-10,FY27,Rajasthan,15992,137264,0
 2026-10,FY27,Sikkim,3,624,0
-2026-10,FY27,Tamil Nadu,19885,151352,0
+2026-10,FY27,Tamil Nadu,19885,151353,0
 2026-10,FY27,Telangana,11788,76062,0
-2026-10,FY27,Tripura,43,3950,0
-2026-10,FY27,Uttar Pradesh,18879,265983,0
+2026-10,FY27,Tripura,43,3949,0
+2026-10,FY27,Uttar Pradesh,18881,266029,0
 2026-10,FY27,Uttarakhand,1190,21551,0
-2026-10,FY27,West Bengal,5473,134143,0
+2026-10,FY27,West Bengal,5473,134141,0
 2026-11,FY27,Andaman & Nicobar Islands,24,691,0
 2026-11,FY27,Andhra Pradesh,9136,77962,0
 2026-11,FY27,Arunachal Pradesh,6,1403,0
 2026-11,FY27,Assam,483,37758,0
-2026-11,FY27,Bihar,6045,234002,0
-2026-11,FY27,Chandigarh,113,3612,0
-2026-11,FY27,Chhattisgarh,5281,103463,0
+2026-11,FY27,Bihar,6045,234006,0
+2026-11,FY27,Chandigarh,114,3618,0
+2026-11,FY27,Chhattisgarh,5282,103478,0
 2026-11,FY27,Dadra & Nagar Haveli and Daman & Diu,30,1827,0
-2026-11,FY27,Delhi,7137,88557,0
+2026-11,FY27,Delhi,7137,88566,0
 2026-11,FY27,Goa,950,6508,0
 2026-11,FY27,Gujarat,8934,228957,0
-2026-11,FY27,Haryana,2358,122203,0
+2026-11,FY27,Haryana,2358,122206,0
 2026-11,FY27,Himachal Pradesh,164,10633,0
-2026-11,FY27,Jammu and Kashmir,410,12735,0
-2026-11,FY27,Jharkhand,2196,91810,0
-2026-11,FY27,Karnataka,23228,171508,0
-2026-11,FY27,Kerala,9764,53257,0
+2026-11,FY27,Jammu and Kashmir,411,12736,0
+2026-11,FY27,Jharkhand,2196,91821,0
+2026-11,FY27,Karnataka,23234,171534,0
+2026-11,FY27,Kerala,9768,53292,0
 2026-11,FY27,Ladakh,0,26,0
 2026-11,FY27,Lakshadweep,7,119,0
-2026-11,FY27,Madhya Pradesh,19340,281361,0
-2026-11,FY27,Maharashtra,35108,329077,0
+2026-11,FY27,Madhya Pradesh,19345,281428,0
+2026-11,FY27,Maharashtra,35108,329100,0
 2026-11,FY27,Manipur,179,3308,0
 2026-11,FY27,Meghalaya,4,2546,0
 2026-11,FY27,Mizoram,216,2086,0
 2026-11,FY27,Nagaland,0,824,0
 2026-11,FY27,Odisha,12421,79122,0
 2026-11,FY27,Puducherry,524,5385,0
-2026-11,FY27,Punjab,4243,100931,0
-2026-11,FY27,Rajasthan,16824,282345,0
+2026-11,FY27,Punjab,4243,100930,0
+2026-11,FY27,Rajasthan,16824,282347,0
 2026-11,FY27,Sikkim,0,511,0
 2026-11,FY27,Tamil Nadu,21660,184640,0
 2026-11,FY27,Telangana,12076,104135,0
 2026-11,FY27,Tripura,65,4642,0
-2026-11,FY27,Uttar Pradesh,20996,612217,0
-2026-11,FY27,Uttarakhand,1345,41358,0
+2026-11,FY27,Uttar Pradesh,21035,612509,0
+2026-11,FY27,Uttarakhand,1345,41359,0
 2026-11,FY27,West Bengal,3565,113329,0
-2026-12,FY27,Andaman & Nicobar Islands,22,374,1
-2026-12,FY27,Andhra Pradesh,4285,31699,1
-2026-12,FY27,Arunachal Pradesh,2,704,1
-2026-12,FY27,Assam,210,13365,1
-2026-12,FY27,Bihar,1935,57363,1
-2026-12,FY27,Chandigarh,28,863,1
-2026-12,FY27,Chhattisgarh,1726,17315,1
-2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,16,1314,1
-2026-12,FY27,Delhi,3030,24150,1
-2026-12,FY27,Goa,404,2736,1
-2026-12,FY27,Gujarat,3972,70394,1
-2026-12,FY27,Haryana,786,27076,1
-2026-12,FY27,Himachal Pradesh,87,8582,1
-2026-12,FY27,Jammu and Kashmir,133,2853,1
-2026-12,FY27,Jharkhand,743,17946,1
-2026-12,FY27,Karnataka,10184,54911,1
-2026-12,FY27,Kerala,5645,27215,1
+2026-12,FY27,Andaman & Nicobar Islands,24,424,1
+2026-12,FY27,Andhra Pradesh,4574,33797,1
+2026-12,FY27,Arunachal Pradesh,2,786,1
+2026-12,FY27,Assam,232,14379,1
+2026-12,FY27,Bihar,2080,59945,1
+2026-12,FY27,Chandigarh,32,918,1
+2026-12,FY27,Chhattisgarh,1845,18469,1
+2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,16,1394,1
+2026-12,FY27,Delhi,3214,25780,1
+2026-12,FY27,Goa,457,2953,1
+2026-12,FY27,Gujarat,4280,75065,1
+2026-12,FY27,Haryana,845,28276,1
+2026-12,FY27,Himachal Pradesh,99,9164,1
+2026-12,FY27,Jammu and Kashmir,138,3070,1
+2026-12,FY27,Jharkhand,787,19352,1
+2026-12,FY27,Karnataka,10968,58576,1
+2026-12,FY27,Kerala,6060,29420,1
 2026-12,FY27,Ladakh,1,16,1
-2026-12,FY27,Lakshadweep,0,51,1
-2026-12,FY27,Madhya Pradesh,6022,52110,1
-2026-12,FY27,Maharashtra,14354,124682,1
-2026-12,FY27,Manipur,76,1416,1
-2026-12,FY27,Meghalaya,3,1486,1
-2026-12,FY27,Mizoram,101,1194,1
-2026-12,FY27,Nagaland,0,418,1
-2026-12,FY27,Odisha,5651,27422,1
-2026-12,FY27,Puducherry,320,2348,1
-2026-12,FY27,Punjab,1456,42902,1
-2026-12,FY27,Rajasthan,6452,58409,1
-2026-12,FY27,Sikkim,0,151,1
-2026-12,FY27,Tamil Nadu,10455,74436,1
-2026-12,FY27,Telangana,5730,38026,1
-2026-12,FY27,Tripura,32,1622,1
-2026-12,FY27,Uttar Pradesh,7912,162204,1
-2026-12,FY27,Uttarakhand,608,11127,1
-2026-12,FY27,West Bengal,1740,47660,1
+2026-12,FY27,Lakshadweep,0,53,1
+2026-12,FY27,Madhya Pradesh,6543,55169,1
+2026-12,FY27,Maharashtra,15295,131963,1
+2026-12,FY27,Manipur,93,1638,1
+2026-12,FY27,Meghalaya,3,1604,1
+2026-12,FY27,Mizoram,105,1297,1
+2026-12,FY27,Nagaland,0,471,1
+2026-12,FY27,Odisha,6118,29554,1
+2026-12,FY27,Puducherry,337,2544,1
+2026-12,FY27,Punjab,1607,45337,1
+2026-12,FY27,Rajasthan,7030,61387,1
+2026-12,FY27,Sikkim,0,165,1
+2026-12,FY27,Tamil Nadu,11446,80854,1
+2026-12,FY27,Telangana,6147,40706,1
+2026-12,FY27,Tripura,36,1716,1
+2026-12,FY27,Uttar Pradesh,8450,169135,1
+2026-12,FY27,Uttarakhand,652,11775,1
+2026-12,FY27,West Bengal,1861,51175,1
