@@ -2323,7 +2323,7 @@ month,fy,state,oem,units,partial
 2025-05,FY26,Karnataka,Simple Energy,143,0
 2025-05,FY26,Karnataka,TVS,2792,0
 2025-05,FY26,Karnataka,Ultraviolette,31,0
-2025-06,FY26,Karnataka,Ather,3756,0
+2025-06,FY26,Karnataka,Ather,3755,0
 2025-06,FY26,Karnataka,BGauss,691,0
 2025-06,FY26,Karnataka,Bajaj,1416,0
 2025-06,FY26,Karnataka,Bounce,250,0
@@ -2428,7 +2428,7 @@ month,fy,state,oem,units,partial
 2025-09,FY26,Karnataka,Ultraviolette,31,0
 2025-10,FY26,Karnataka,Ather,5656,0
 2025-10,FY26,Karnataka,BGauss,142,0
-2025-10,FY26,Karnataka,Bajaj,2041,0
+2025-10,FY26,Karnataka,Bajaj,2042,0
 2025-10,FY26,Karnataka,Bounce,7,0
 2025-10,FY26,Karnataka,E-Sprinto,440,0
 2025-10,FY26,Karnataka,Greaves (Ampere),532,0
@@ -3579,7 +3579,7 @@ month,fy,state,oem,units,partial
 2025-10,FY26,Odisha,Ather,1234,0
 2025-10,FY26,Odisha,BGauss,19,0
 2025-10,FY26,Odisha,Bajaj,1605,0
-2025-10,FY26,Odisha,Greaves (Ampere),782,0
+2025-10,FY26,Odisha,Greaves (Ampere),781,0
 2025-10,FY26,Odisha,Hero (Vida),1331,0
 2025-10,FY26,Odisha,Hero Electric,1,0
 2025-10,FY26,Odisha,Honda,10,0
@@ -5075,7 +5075,7 @@ month,fy,state,oem,units,partial
 2025-04,FY26,Uttar Pradesh,Ultraviolette,2,0
 2025-05,FY26,Uttar Pradesh,Ather,421,0
 2025-05,FY26,Uttar Pradesh,BGauss,64,0
-2025-05,FY26,Uttar Pradesh,Bajaj,2028,0
+2025-05,FY26,Uttar Pradesh,Bajaj,2027,0
 2025-05,FY26,Uttar Pradesh,Benling,2,0
 2025-05,FY26,Uttar Pradesh,Greaves (Ampere),190,0
 2025-05,FY26,Uttar Pradesh,Hero (Vida),874,0
@@ -5392,7 +5392,7 @@ month,fy,state,oem,units,partial
 2025-11,FY26,West Bengal,Ather,302,0
 2025-11,FY26,West Bengal,Bajaj,431,0
 2025-11,FY26,West Bengal,Greaves (Ampere),232,0
-2025-11,FY26,West Bengal,Hero (Vida),477,0
+2025-11,FY26,West Bengal,Hero (Vida),476,0
 2025-11,FY26,West Bengal,Joy e-bike (Wardwizard),2,0
 2025-11,FY26,West Bengal,Kinetic Green,3,0
 2025-11,FY26,West Bengal,Komaki,4,0
