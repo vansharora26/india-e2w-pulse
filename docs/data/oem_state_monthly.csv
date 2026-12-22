@@ -19675,7 +19675,7 @@ month,fy,state,oem,units,partial
 2025-11,FY26,Jharkhand,Quantum,9,0
 2025-11,FY26,Jharkhand,Revolt,4,0
 2025-11,FY26,Jharkhand,TVS,338,0
-2025-11,FY26,Karnataka,Ather,3778,0
+2025-11,FY26,Karnataka,Ather,3779,0
 2025-11,FY26,Karnataka,BGauss,166,0
 2025-11,FY26,Karnataka,Bajaj,1666,0
 2025-11,FY26,Karnataka,Benling,1,0
@@ -20619,7 +20619,7 @@ month,fy,state,oem,units,partial
 2026-01,FY26,Karnataka,Oben,62,0
 2026-01,FY26,Karnataka,Okinawa,10,0
 2026-01,FY26,Karnataka,Ola Electric,573,0
-2026-01,FY26,Karnataka,Others,108,0
+2026-01,FY26,Karnataka,Others,107,0
 2026-01,FY26,Karnataka,Pure EV,22,0
 2026-01,FY26,Karnataka,Quantum,52,0
 2026-01,FY26,Karnataka,Revolt,25,0
@@ -24127,7 +24127,7 @@ month,fy,state,oem,units,partial
 2026-08,FY27,Jharkhand,Revolt,7,0
 2026-08,FY27,Jharkhand,Simple Energy,1,0
 2026-08,FY27,Jharkhand,Suzuki,2,0
-2026-08,FY27,Jharkhand,TVS,593,0
+2026-08,FY27,Jharkhand,TVS,592,0
 2026-08,FY27,Karnataka,Ather,6209,0
 2026-08,FY27,Karnataka,BGauss,704,0
 2026-08,FY27,Karnataka,Bajaj,2414,0
@@ -24240,7 +24240,7 @@ month,fy,state,oem,units,partial
 2026-08,FY27,Odisha,Ather,1504,0
 2026-08,FY27,Odisha,BGauss,73,0
 2026-08,FY27,Odisha,Bajaj,2668,0
-2026-08,FY27,Odisha,Greaves (Ampere),671,0
+2026-08,FY27,Odisha,Greaves (Ampere),672,0
 2026-08,FY27,Odisha,Hero (Vida),2954,0
 2026-08,FY27,Odisha,Honda,46,0
 2026-08,FY27,Odisha,Kinetic (DX),2,0
@@ -24392,7 +24392,7 @@ month,fy,state,oem,units,partial
 2026-08,FY27,Uttar Pradesh,River,1,0
 2026-08,FY27,Uttar Pradesh,Simple Energy,14,0
 2026-08,FY27,Uttar Pradesh,Suzuki,8,0
-2026-08,FY27,Uttar Pradesh,TVS,4231,0
+2026-08,FY27,Uttar Pradesh,TVS,4232,0
 2026-08,FY27,Uttar Pradesh,Ultraviolette,2,0
 2026-08,FY27,Uttar Pradesh,Yamaha,7,0
 2026-08,FY27,Uttarakhand,Ather,143,0
@@ -24884,7 +24884,7 @@ month,fy,state,oem,units,partial
 2026-09,FY27,Tripura,TVS,4,0
 2026-09,FY27,Uttar Pradesh,Ather,1978,0
 2026-09,FY27,Uttar Pradesh,BGauss,109,0
-2026-09,FY27,Uttar Pradesh,Bajaj,4266,0
+2026-09,FY27,Uttar Pradesh,Bajaj,4267,0
 2026-09,FY27,Uttar Pradesh,Benling,2,0
 2026-09,FY27,Uttar Pradesh,Greaves (Ampere),339,0
 2026-09,FY27,Uttar Pradesh,Hero (Vida),2396,0
@@ -25014,7 +25014,7 @@ month,fy,state,oem,units,partial
 2026-10,FY27,Chandigarh,Komaki,1,0
 2026-10,FY27,Chandigarh,Others,2,0
 2026-10,FY27,Chandigarh,TVS,17,0
-2026-10,FY27,Chhattisgarh,Ather,647,0
+2026-10,FY27,Chhattisgarh,Ather,648,0
 2026-10,FY27,Chhattisgarh,BGauss,69,0
 2026-10,FY27,Chhattisgarh,Bajaj,970,0
 2026-10,FY27,Chhattisgarh,Greaves (Ampere),89,0
@@ -25152,7 +25152,7 @@ month,fy,state,oem,units,partial
 2026-10,FY27,Jharkhand,Revolt,8,0
 2026-10,FY27,Jharkhand,TVS,718,0
 2026-10,FY27,Jharkhand,Yamaha,4,0
-2026-10,FY27,Karnataka,Ather,5299,0
+2026-10,FY27,Karnataka,Ather,5302,0
 2026-10,FY27,Karnataka,BGauss,683,0
 2026-10,FY27,Karnataka,Bajaj,2737,0
 2026-10,FY27,Karnataka,Bounce,825,0
@@ -25175,7 +25175,7 @@ month,fy,state,oem,units,partial
 2026-10,FY27,Karnataka,River,1257,0
 2026-10,FY27,Karnataka,Simple Energy,597,0
 2026-10,FY27,Karnataka,Suzuki,51,0
-2026-10,FY27,Karnataka,TVS,7040,0
+2026-10,FY27,Karnataka,TVS,7041,0
 2026-10,FY27,Karnataka,Ultraviolette,105,0
 2026-10,FY27,Karnataka,Yamaha,15,0
 2026-10,FY27,Kerala,Ather,2122,0
@@ -25203,8 +25203,8 @@ month,fy,state,oem,units,partial
 2026-10,FY27,Lakshadweep,River,1,0
 2026-10,FY27,Lakshadweep,TVS,2,0
 2026-10,FY27,Madhya Pradesh,Ather,1720,0
-2026-10,FY27,Madhya Pradesh,BGauss,272,0
-2026-10,FY27,Madhya Pradesh,Bajaj,4240,0
+2026-10,FY27,Madhya Pradesh,BGauss,273,0
+2026-10,FY27,Madhya Pradesh,Bajaj,4242,0
 2026-10,FY27,Madhya Pradesh,Greaves (Ampere),205,0
 2026-10,FY27,Madhya Pradesh,Hero (Vida),3130,0
 2026-10,FY27,Madhya Pradesh,Honda,135,0
@@ -25409,7 +25409,7 @@ month,fy,state,oem,units,partial
 2026-10,FY27,Uttar Pradesh,Bajaj,3616,0
 2026-10,FY27,Uttar Pradesh,Benling,2,0
 2026-10,FY27,Uttar Pradesh,Greaves (Ampere),580,0
-2026-10,FY27,Uttar Pradesh,Hero (Vida),3134,0
+2026-10,FY27,Uttar Pradesh,Hero (Vida),3136,0
 2026-10,FY27,Uttar Pradesh,Honda,201,0
 2026-10,FY27,Uttar Pradesh,Joy e-bike (Wardwizard),8,0
 2026-10,FY27,Uttar Pradesh,Kinetic (DX),80,0
@@ -25628,7 +25628,7 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Gujarat,Yamaha,6,0
 2026-11,FY27,Haryana,Ather,373,0
 2026-11,FY27,Haryana,BGauss,14,0
-2026-11,FY27,Haryana,Bajaj,523,0
+2026-11,FY27,Haryana,Bajaj,522,0
 2026-11,FY27,Haryana,Greaves (Ampere),111,0
 2026-11,FY27,Haryana,Hero (Vida),163,0
 2026-11,FY27,Haryana,Honda,39,0
@@ -25704,14 +25704,14 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Karnataka,Quantum,191,0
 2026-11,FY27,Karnataka,Revolt,133,0
 2026-11,FY27,Karnataka,River,901,0
-2026-11,FY27,Karnataka,Simple Energy,691,0
+2026-11,FY27,Karnataka,Simple Energy,692,0
 2026-11,FY27,Karnataka,Suzuki,64,0
-2026-11,FY27,Karnataka,TVS,6665,0
+2026-11,FY27,Karnataka,TVS,6668,0
 2026-11,FY27,Karnataka,Ultraviolette,35,0
 2026-11,FY27,Karnataka,Yamaha,14,0
 2026-11,FY27,Kerala,Ather,2270,0
 2026-11,FY27,Kerala,BGauss,36,0
-2026-11,FY27,Kerala,Bajaj,1672,0
+2026-11,FY27,Kerala,Bajaj,1674,0
 2026-11,FY27,Kerala,Greaves (Ampere),115,0
 2026-11,FY27,Kerala,Hero (Vida),1141,0
 2026-11,FY27,Kerala,Honda,25,0
@@ -25721,7 +25721,7 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Kerala,Others,18,0
 2026-11,FY27,Kerala,Revolt,33,0
 2026-11,FY27,Kerala,River,1732,0
-2026-11,FY27,Kerala,Simple Energy,152,0
+2026-11,FY27,Kerala,Simple Energy,153,0
 2026-11,FY27,Kerala,Suzuki,41,0
 2026-11,FY27,Kerala,TVS,2373,0
 2026-11,FY27,Kerala,Ultraviolette,30,0
@@ -25732,7 +25732,7 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Lakshadweep,TVS,1,0
 2026-11,FY27,Madhya Pradesh,Ather,1605,0
 2026-11,FY27,Madhya Pradesh,BGauss,428,0
-2026-11,FY27,Madhya Pradesh,Bajaj,6179,0
+2026-11,FY27,Madhya Pradesh,Bajaj,6189,0
 2026-11,FY27,Madhya Pradesh,Greaves (Ampere),336,0
 2026-11,FY27,Madhya Pradesh,Hero (Vida),3460,0
 2026-11,FY27,Madhya Pradesh,Honda,161,0
@@ -25848,7 +25848,7 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Punjab,TVS,1374,0
 2026-11,FY27,Punjab,Ultraviolette,14,0
 2026-11,FY27,Punjab,Yamaha,1,0
-2026-11,FY27,Rajasthan,Ather,2984,0
+2026-11,FY27,Rajasthan,Ather,2985,0
 2026-11,FY27,Rajasthan,BGauss,603,0
 2026-11,FY27,Rajasthan,Bajaj,3275,0
 2026-11,FY27,Rajasthan,E-Sprinto,380,0
@@ -25931,9 +25931,9 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Tripura,Greaves (Ampere),9,0
 2026-11,FY27,Tripura,Hero (Vida),20,0
 2026-11,FY27,Tripura,TVS,10,0
-2026-11,FY27,Uttar Pradesh,Ather,2676,0
+2026-11,FY27,Uttar Pradesh,Ather,2680,0
 2026-11,FY27,Uttar Pradesh,BGauss,195,0
-2026-11,FY27,Uttar Pradesh,Bajaj,5186,0
+2026-11,FY27,Uttar Pradesh,Bajaj,5189,0
 2026-11,FY27,Uttar Pradesh,Benling,2,0
 2026-11,FY27,Uttar Pradesh,Greaves (Ampere),802,0
 2026-11,FY27,Uttar Pradesh,Hero (Vida),3363,0
@@ -25946,7 +25946,7 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Uttar Pradesh,Oben,118,0
 2026-11,FY27,Uttar Pradesh,Odysse,10,0
 2026-11,FY27,Uttar Pradesh,Okinawa,7,0
-2026-11,FY27,Uttar Pradesh,Ola Electric,1866,0
+2026-11,FY27,Uttar Pradesh,Ola Electric,1869,0
 2026-11,FY27,Uttar Pradesh,Others,74,0
 2026-11,FY27,Uttar Pradesh,Pure EV,9,0
 2026-11,FY27,Uttar Pradesh,Quantum,14,0
@@ -25954,7 +25954,7 @@ month,fy,state,oem,units,partial
 2026-11,FY27,Uttar Pradesh,River,59,0
 2026-11,FY27,Uttar Pradesh,Simple Energy,51,0
 2026-11,FY27,Uttar Pradesh,Suzuki,8,0
-2026-11,FY27,Uttar Pradesh,TVS,5297,0
+2026-11,FY27,Uttar Pradesh,TVS,5302,0
 2026-11,FY27,Uttar Pradesh,Ultraviolette,2,0
 2026-11,FY27,Uttar Pradesh,Yamaha,10,0
 2026-11,FY27,Uttarakhand,Ather,285,0
@@ -25996,193 +25996,195 @@ month,fy,state,oem,units,partial
 2026-11,FY27,West Bengal,Yamaha,10,0
 2026-12,FY27,Andaman & Nicobar Islands,Bajaj,23,1
 2026-12,FY27,Andaman & Nicobar Islands,TVS,1,1
-2026-12,FY27,Andhra Pradesh,Ather,970,1
-2026-12,FY27,Andhra Pradesh,BGauss,86,1
-2026-12,FY27,Andhra Pradesh,Bajaj,1326,1
+2026-12,FY27,Andhra Pradesh,Ather,1045,1
+2026-12,FY27,Andhra Pradesh,BGauss,88,1
+2026-12,FY27,Andhra Pradesh,Bajaj,1399,1
 2026-12,FY27,Andhra Pradesh,Benling,7,1
-2026-12,FY27,Andhra Pradesh,Greaves (Ampere),142,1
-2026-12,FY27,Andhra Pradesh,Hero (Vida),637,1
+2026-12,FY27,Andhra Pradesh,Greaves (Ampere),145,1
+2026-12,FY27,Andhra Pradesh,Hero (Vida),658,1
 2026-12,FY27,Andhra Pradesh,Honda,3,1
-2026-12,FY27,Andhra Pradesh,Kinetic (DX),43,1
-2026-12,FY27,Andhra Pradesh,Kinetic Green,31,1
+2026-12,FY27,Andhra Pradesh,Kinetic (DX),44,1
+2026-12,FY27,Andhra Pradesh,Kinetic Green,32,1
 2026-12,FY27,Andhra Pradesh,Komaki,21,1
 2026-12,FY27,Andhra Pradesh,Lectrix,2,1
-2026-12,FY27,Andhra Pradesh,Oben,46,1
-2026-12,FY27,Andhra Pradesh,Ola Electric,169,1
-2026-12,FY27,Andhra Pradesh,Others,26,1
+2026-12,FY27,Andhra Pradesh,Oben,50,1
+2026-12,FY27,Andhra Pradesh,Ola Electric,180,1
+2026-12,FY27,Andhra Pradesh,Others,27,1
 2026-12,FY27,Andhra Pradesh,Pure EV,5,1
 2026-12,FY27,Andhra Pradesh,Quantum,12,1
-2026-12,FY27,Andhra Pradesh,Revolt,5,1
-2026-12,FY27,Andhra Pradesh,River,388,1
-2026-12,FY27,Andhra Pradesh,Simple Energy,98,1
-2026-12,FY27,Andhra Pradesh,Suzuki,45,1
-2026-12,FY27,Andhra Pradesh,TVS,1570,1
-2026-12,FY27,Andhra Pradesh,Ultraviolette,6,1
+2026-12,FY27,Andhra Pradesh,Revolt,6,1
+2026-12,FY27,Andhra Pradesh,River,404,1
+2026-12,FY27,Andhra Pradesh,Simple Energy,103,1
+2026-12,FY27,Andhra Pradesh,Suzuki,46,1
+2026-12,FY27,Andhra Pradesh,TVS,1669,1
+2026-12,FY27,Andhra Pradesh,Ultraviolette,8,1
 2026-12,FY27,Andhra Pradesh,Yamaha,2,1
 2026-12,FY27,Arunachal Pradesh,Ather,1,1
 2026-12,FY27,Arunachal Pradesh,Suzuki,1,1
-2026-12,FY27,Assam,Ather,79,1
-2026-12,FY27,Assam,Bajaj,29,1
+2026-12,FY27,Assam,Ather,83,1
+2026-12,FY27,Assam,Bajaj,30,1
 2026-12,FY27,Assam,Greaves (Ampere),9,1
-2026-12,FY27,Assam,Hero (Vida),30,1
+2026-12,FY27,Assam,Hero (Vida),32,1
 2026-12,FY27,Assam,Komaki,5,1
-2026-12,FY27,Assam,Lectrix,8,1
+2026-12,FY27,Assam,Lectrix,9,1
 2026-12,FY27,Assam,Odysse,1,1
 2026-12,FY27,Assam,Ola Electric,1,1
-2026-12,FY27,Assam,Others,6,1
+2026-12,FY27,Assam,Others,8,1
 2026-12,FY27,Assam,Pure EV,6,1
 2026-12,FY27,Assam,Revolt,1,1
 2026-12,FY27,Assam,River,1,1
 2026-12,FY27,Assam,Suzuki,2,1
-2026-12,FY27,Assam,TVS,104,1
+2026-12,FY27,Assam,TVS,106,1
 2026-12,FY27,Assam,Ultraviolette,1,1
-2026-12,FY27,Bihar,Ather,293,1
+2026-12,FY27,Bihar,Ather,296,1
 2026-12,FY27,Bihar,BGauss,5,1
-2026-12,FY27,Bihar,Bajaj,211,1
-2026-12,FY27,Bihar,Greaves (Ampere),461,1
-2026-12,FY27,Bihar,Hero (Vida),521,1
+2026-12,FY27,Bihar,Bajaj,213,1
+2026-12,FY27,Bihar,Greaves (Ampere),485,1
+2026-12,FY27,Bihar,Hero (Vida),536,1
 2026-12,FY27,Bihar,Honda,2,1
 2026-12,FY27,Bihar,Joy e-bike (Wardwizard),1,1
 2026-12,FY27,Bihar,Kinetic (DX),8,1
 2026-12,FY27,Bihar,Kinetic Green,5,1
 2026-12,FY27,Bihar,Komaki,19,1
 2026-12,FY27,Bihar,Lectrix,34,1
-2026-12,FY27,Bihar,Oben,57,1
+2026-12,FY27,Bihar,Oben,68,1
 2026-12,FY27,Bihar,Okinawa,4,1
-2026-12,FY27,Bihar,Ola Electric,165,1
+2026-12,FY27,Bihar,Ola Electric,174,1
 2026-12,FY27,Bihar,Others,11,1
 2026-12,FY27,Bihar,Pure EV,5,1
-2026-12,FY27,Bihar,Revolt,99,1
+2026-12,FY27,Bihar,Revolt,102,1
 2026-12,FY27,Bihar,River,22,1
 2026-12,FY27,Bihar,Simple Energy,5,1
 2026-12,FY27,Bihar,Suzuki,2,1
-2026-12,FY27,Bihar,TVS,529,1
+2026-12,FY27,Bihar,TVS,548,1
 2026-12,FY27,Bihar,Yamaha,4,1
 2026-12,FY27,Chandigarh,Ather,8,1
 2026-12,FY27,Chandigarh,Bajaj,7,1
-2026-12,FY27,Chandigarh,Greaves (Ampere),3,1
-2026-12,FY27,Chandigarh,Hero (Vida),8,1
+2026-12,FY27,Chandigarh,Greaves (Ampere),5,1
+2026-12,FY27,Chandigarh,Hero (Vida),9,1
 2026-12,FY27,Chandigarh,Honda,1,1
 2026-12,FY27,Chandigarh,Oben,1,1
 2026-12,FY27,Chandigarh,TVS,7,1
-2026-12,FY27,Chhattisgarh,Ather,348,1
-2026-12,FY27,Chhattisgarh,BGauss,52,1
-2026-12,FY27,Chhattisgarh,Bajaj,469,1
-2026-12,FY27,Chhattisgarh,Greaves (Ampere),44,1
-2026-12,FY27,Chhattisgarh,Hero (Vida),204,1
-2026-12,FY27,Chhattisgarh,Honda,34,1
-2026-12,FY27,Chhattisgarh,Kinetic (DX),11,1
+2026-12,FY27,Chhattisgarh,Ather,378,1
+2026-12,FY27,Chhattisgarh,BGauss,53,1
+2026-12,FY27,Chhattisgarh,Bajaj,488,1
+2026-12,FY27,Chhattisgarh,Greaves (Ampere),46,1
+2026-12,FY27,Chhattisgarh,Hero (Vida),215,1
+2026-12,FY27,Chhattisgarh,Honda,36,1
+2026-12,FY27,Chhattisgarh,Kinetic (DX),12,1
 2026-12,FY27,Chhattisgarh,Kinetic Green,4,1
 2026-12,FY27,Chhattisgarh,Komaki,1,1
 2026-12,FY27,Chhattisgarh,Lectrix,2,1
 2026-12,FY27,Chhattisgarh,Oben,3,1
-2026-12,FY27,Chhattisgarh,Okinawa,2,1
-2026-12,FY27,Chhattisgarh,Ola Electric,84,1
+2026-12,FY27,Chhattisgarh,Okinawa,3,1
+2026-12,FY27,Chhattisgarh,Ola Electric,86,1
 2026-12,FY27,Chhattisgarh,Others,3,1
 2026-12,FY27,Chhattisgarh,Revolt,4,1
-2026-12,FY27,Chhattisgarh,River,22,1
+2026-12,FY27,Chhattisgarh,River,23,1
 2026-12,FY27,Chhattisgarh,Simple Energy,3,1
 2026-12,FY27,Chhattisgarh,Suzuki,2,1
-2026-12,FY27,Chhattisgarh,TVS,925,1
+2026-12,FY27,Chhattisgarh,TVS,960,1
 2026-12,FY27,Chhattisgarh,Ultraviolette,1,1
 2026-12,FY27,Chhattisgarh,Yamaha,1,1
 2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,Ather,5,1
 2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,BGauss,2,1
-2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,Bajaj,10,1
+2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,Bajaj,11,1
 2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,Suzuki,2,1
 2026-12,FY27,Dadra & Nagar Haveli and Daman & Diu,TVS,3,1
-2026-12,FY27,Delhi,Ather,505,1
-2026-12,FY27,Delhi,BGauss,658,1
-2026-12,FY27,Delhi,Bajaj,484,1
-2026-12,FY27,Delhi,E-Sprinto,494,1
-2026-12,FY27,Delhi,Greaves (Ampere),104,1
-2026-12,FY27,Delhi,Hero (Vida),349,1
-2026-12,FY27,Delhi,Honda,23,1
-2026-12,FY27,Delhi,Kinetic (DX),8,1
+2026-12,FY27,Delhi,Ather,557,1
+2026-12,FY27,Delhi,BGauss,662,1
+2026-12,FY27,Delhi,Bajaj,530,1
+2026-12,FY27,Delhi,E-Sprinto,500,1
+2026-12,FY27,Delhi,Greaves (Ampere),106,1
+2026-12,FY27,Delhi,Hero (Vida),372,1
+2026-12,FY27,Delhi,Honda,30,1
+2026-12,FY27,Delhi,Kinetic (DX),13,1
 2026-12,FY27,Delhi,Kinetic Green,1,1
-2026-12,FY27,Delhi,Komaki,2,1
-2026-12,FY27,Delhi,Lectrix,32,1
-2026-12,FY27,Delhi,Motovolt,95,1
-2026-12,FY27,Delhi,Oben,49,1
+2026-12,FY27,Delhi,Komaki,3,1
+2026-12,FY27,Delhi,Lectrix,58,1
+2026-12,FY27,Delhi,Motovolt,122,1
+2026-12,FY27,Delhi,Oben,54,1
 2026-12,FY27,Delhi,Okinawa,7,1
-2026-12,FY27,Delhi,Ola Electric,73,1
-2026-12,FY27,Delhi,Others,292,1
+2026-12,FY27,Delhi,Ola Electric,88,1
+2026-12,FY27,Delhi,Others,293,1
 2026-12,FY27,Delhi,Quantum,77,1
 2026-12,FY27,Delhi,Revolt,66,1
-2026-12,FY27,Delhi,River,100,1
-2026-12,FY27,Delhi,Simple Energy,11,1
+2026-12,FY27,Delhi,River,105,1
+2026-12,FY27,Delhi,Simple Energy,12,1
 2026-12,FY27,Delhi,Suzuki,22,1
-2026-12,FY27,Delhi,TVS,662,1
+2026-12,FY27,Delhi,TVS,694,1
 2026-12,FY27,Delhi,Ultraviolette,7,1
 2026-12,FY27,Delhi,Yamaha,6,1
-2026-12,FY27,Goa,Ather,153,1
-2026-12,FY27,Goa,Bajaj,247,1
+2026-12,FY27,Goa,Ather,162,1
+2026-12,FY27,Goa,Bajaj,259,1
 2026-12,FY27,Goa,Greaves (Ampere),14,1
-2026-12,FY27,Goa,Hero (Vida),9,1
+2026-12,FY27,Goa,Hero (Vida),11,1
 2026-12,FY27,Goa,Komaki,3,1
 2026-12,FY27,Goa,Lectrix,2,1
 2026-12,FY27,Goa,Others,4,1
-2026-12,FY27,Goa,Simple Energy,65,1
-2026-12,FY27,Goa,TVS,50,1
-2026-12,FY27,Goa,Yamaha,7,1
-2026-12,FY27,Gujarat,Ather,1148,1
-2026-12,FY27,Gujarat,BGauss,114,1
-2026-12,FY27,Gujarat,Bajaj,2317,1
-2026-12,FY27,Gujarat,Greaves (Ampere),101,1
-2026-12,FY27,Gujarat,Hero (Vida),457,1
-2026-12,FY27,Gujarat,Honda,24,1
+2026-12,FY27,Goa,Simple Energy,69,1
+2026-12,FY27,Goa,TVS,52,1
+2026-12,FY27,Goa,Yamaha,8,1
+2026-12,FY27,Gujarat,Ather,1219,1
+2026-12,FY27,Gujarat,BGauss,120,1
+2026-12,FY27,Gujarat,Bajaj,2432,1
+2026-12,FY27,Gujarat,Greaves (Ampere),120,1
+2026-12,FY27,Gujarat,Hero (Vida),480,1
+2026-12,FY27,Gujarat,Honda,25,1
 2026-12,FY27,Gujarat,Jitendra EV,3,1
 2026-12,FY27,Gujarat,Joy e-bike (Wardwizard),1,1
 2026-12,FY27,Gujarat,Kinetic (DX),31,1
 2026-12,FY27,Gujarat,Lectrix,3,1
-2026-12,FY27,Gujarat,Oben,32,1
-2026-12,FY27,Gujarat,Ola Electric,120,1
-2026-12,FY27,Gujarat,Others,26,1
+2026-12,FY27,Gujarat,Oben,33,1
+2026-12,FY27,Gujarat,Ola Electric,126,1
+2026-12,FY27,Gujarat,Others,27,1
 2026-12,FY27,Gujarat,Pure EV,2,1
-2026-12,FY27,Gujarat,Revolt,42,1
-2026-12,FY27,Gujarat,River,68,1
+2026-12,FY27,Gujarat,Revolt,45,1
+2026-12,FY27,Gujarat,River,71,1
 2026-12,FY27,Gujarat,Simple Energy,8,1
-2026-12,FY27,Gujarat,Suzuki,59,1
-2026-12,FY27,Gujarat,TVS,903,1
+2026-12,FY27,Gujarat,Suzuki,64,1
+2026-12,FY27,Gujarat,TVS,938,1
 2026-12,FY27,Gujarat,Ultraviolette,5,1
 2026-12,FY27,Gujarat,Yamaha,9,1
-2026-12,FY27,Haryana,Ather,162,1
-2026-12,FY27,Haryana,Bajaj,217,1
+2026-12,FY27,Haryana,Ather,167,1
+2026-12,FY27,Haryana,Bajaj,223,1
 2026-12,FY27,Haryana,Greaves (Ampere),31,1
-2026-12,FY27,Haryana,Hero (Vida),76,1
+2026-12,FY27,Haryana,Hero (Vida),78,1
 2026-12,FY27,Haryana,Honda,84,1
-2026-12,FY27,Haryana,Lectrix,17,1
+2026-12,FY27,Haryana,Lectrix,19,1
 2026-12,FY27,Haryana,Motovolt,3,1
-2026-12,FY27,Haryana,Oben,17,1
-2026-12,FY27,Haryana,Ola Electric,110,1
+2026-12,FY27,Haryana,Oben,19,1
+2026-12,FY27,Haryana,Ola Electric,117,1
 2026-12,FY27,Haryana,Others,2,1
 2026-12,FY27,Haryana,Revolt,17,1
 2026-12,FY27,Haryana,Suzuki,2,1
-2026-12,FY27,Haryana,TVS,312,1
-2026-12,FY27,Himachal Pradesh,Ather,31,1
+2026-12,FY27,Haryana,TVS,320,1
+2026-12,FY27,Himachal Pradesh,Ather,32,1
 2026-12,FY27,Himachal Pradesh,Bajaj,74,1
 2026-12,FY27,Himachal Pradesh,Greaves (Ampere),9,1
-2026-12,FY27,Himachal Pradesh,Hero (Vida),6,1
+2026-12,FY27,Himachal Pradesh,Hero (Vida),7,1
 2026-12,FY27,Himachal Pradesh,Honda,2,1
 2026-12,FY27,Himachal Pradesh,Komaki,1,1
 2026-12,FY27,Himachal Pradesh,Oben,1,1
 2026-12,FY27,Himachal Pradesh,Okinawa,1,1
-2026-12,FY27,Himachal Pradesh,Ola Electric,1,1
+2026-12,FY27,Himachal Pradesh,Ola Electric,2,1
 2026-12,FY27,Himachal Pradesh,Others,1,1
-2026-12,FY27,Himachal Pradesh,TVS,20,1
-2026-12,FY27,Jammu and Kashmir,Ather,105,1
-2026-12,FY27,Jammu and Kashmir,Bajaj,9,1
+2026-12,FY27,Himachal Pradesh,Revolt,1,1
+2026-12,FY27,Himachal Pradesh,TVS,21,1
+2026-12,FY27,Himachal Pradesh,Ultraviolette,1,1
+2026-12,FY27,Jammu and Kashmir,Ather,115,1
+2026-12,FY27,Jammu and Kashmir,Bajaj,10,1
 2026-12,FY27,Jammu and Kashmir,Greaves (Ampere),8,1
 2026-12,FY27,Jammu and Kashmir,Hero (Vida),9,1
 2026-12,FY27,Jammu and Kashmir,Komaki,1,1
 2026-12,FY27,Jammu and Kashmir,Oben,1,1
-2026-12,FY27,Jammu and Kashmir,Others,1,1
+2026-12,FY27,Jammu and Kashmir,Others,2,1
 2026-12,FY27,Jammu and Kashmir,TVS,22,1
-2026-12,FY27,Jharkhand,Ather,153,1
+2026-12,FY27,Jharkhand,Ather,157,1
 2026-12,FY27,Jharkhand,BGauss,7,1
-2026-12,FY27,Jharkhand,Bajaj,68,1
-2026-12,FY27,Jharkhand,Greaves (Ampere),75,1
-2026-12,FY27,Jharkhand,Hero (Vida),109,1
+2026-12,FY27,Jharkhand,Bajaj,73,1
+2026-12,FY27,Jharkhand,Greaves (Ampere),89,1
+2026-12,FY27,Jharkhand,Hero (Vida),112,1
 2026-12,FY27,Jharkhand,Honda,1,1
 2026-12,FY27,Jharkhand,Komaki,9,1
 2026-12,FY27,Jharkhand,Lectrix,13,1
@@ -26192,235 +26194,237 @@ month,fy,state,oem,units,partial
 2026-12,FY27,Jharkhand,Quantum,2,1
 2026-12,FY27,Jharkhand,Revolt,1,1
 2026-12,FY27,Jharkhand,Suzuki,1,1
-2026-12,FY27,Jharkhand,TVS,432,1
+2026-12,FY27,Jharkhand,TVS,453,1
 2026-12,FY27,Jharkhand,Ultraviolette,4,1
 2026-12,FY27,Jharkhand,Yamaha,4,1
-2026-12,FY27,Karnataka,Ather,3525,1
-2026-12,FY27,Karnataka,BGauss,761,1
-2026-12,FY27,Karnataka,Bajaj,1236,1
+2026-12,FY27,Karnataka,Ather,3717,1
+2026-12,FY27,Karnataka,BGauss,763,1
+2026-12,FY27,Karnataka,Bajaj,1283,1
 2026-12,FY27,Karnataka,Bounce,320,1
-2026-12,FY27,Karnataka,Greaves (Ampere),569,1
-2026-12,FY27,Karnataka,Hero (Vida),1247,1
+2026-12,FY27,Karnataka,Greaves (Ampere),581,1
+2026-12,FY27,Karnataka,Hero (Vida),1291,1
 2026-12,FY27,Karnataka,Honda,182,1
-2026-12,FY27,Karnataka,Kinetic (DX),34,1
+2026-12,FY27,Karnataka,Kinetic (DX),35,1
 2026-12,FY27,Karnataka,Kinetic Green,15,1
-2026-12,FY27,Karnataka,Komaki,37,1
+2026-12,FY27,Karnataka,Komaki,38,1
 2026-12,FY27,Karnataka,Lectrix,28,1
 2026-12,FY27,Karnataka,Motovolt,42,1
-2026-12,FY27,Karnataka,Oben,60,1
-2026-12,FY27,Karnataka,Okinawa,26,1
-2026-12,FY27,Karnataka,Ola Electric,371,1
-2026-12,FY27,Karnataka,Others,79,1
+2026-12,FY27,Karnataka,Oben,64,1
+2026-12,FY27,Karnataka,Okinawa,27,1
+2026-12,FY27,Karnataka,Ola Electric,383,1
+2026-12,FY27,Karnataka,Others,83,1
 2026-12,FY27,Karnataka,Pure EV,4,1
 2026-12,FY27,Karnataka,Quantum,24,1
-2026-12,FY27,Karnataka,Revolt,43,1
-2026-12,FY27,Karnataka,River,376,1
-2026-12,FY27,Karnataka,Simple Energy,221,1
-2026-12,FY27,Karnataka,Suzuki,67,1
-2026-12,FY27,Karnataka,TVS,3834,1
-2026-12,FY27,Karnataka,Ultraviolette,84,1
+2026-12,FY27,Karnataka,Revolt,44,1
+2026-12,FY27,Karnataka,River,398,1
+2026-12,FY27,Karnataka,Simple Energy,233,1
+2026-12,FY27,Karnataka,Suzuki,69,1
+2026-12,FY27,Karnataka,TVS,4030,1
+2026-12,FY27,Karnataka,Ultraviolette,86,1
 2026-12,FY27,Karnataka,Yamaha,8,1
-2026-12,FY27,Kerala,Ather,1765,1
-2026-12,FY27,Kerala,BGauss,29,1
-2026-12,FY27,Kerala,Bajaj,1459,1
-2026-12,FY27,Kerala,Greaves (Ampere),55,1
-2026-12,FY27,Kerala,Hero (Vida),687,1
-2026-12,FY27,Kerala,Honda,18,1
+2026-12,FY27,Kerala,Ather,1878,1
+2026-12,FY27,Kerala,BGauss,30,1
+2026-12,FY27,Kerala,Bajaj,1544,1
+2026-12,FY27,Kerala,Greaves (Ampere),59,1
+2026-12,FY27,Kerala,Hero (Vida),714,1
+2026-12,FY27,Kerala,Honda,19,1
 2026-12,FY27,Kerala,Komaki,1,1
 2026-12,FY27,Kerala,Oben,24,1
 2026-12,FY27,Kerala,Others,10,1
 2026-12,FY27,Kerala,Revolt,19,1
-2026-12,FY27,Kerala,River,1399,1
-2026-12,FY27,Kerala,Simple Energy,70,1
-2026-12,FY27,Kerala,Suzuki,40,1
-2026-12,FY27,Kerala,TVS,1788,1
+2026-12,FY27,Kerala,River,1482,1
+2026-12,FY27,Kerala,Simple Energy,77,1
+2026-12,FY27,Kerala,Suzuki,42,1
+2026-12,FY27,Kerala,TVS,1875,1
 2026-12,FY27,Kerala,Ultraviolette,26,1
 2026-12,FY27,Kerala,Yamaha,28,1
 2026-12,FY27,Ladakh,Suzuki,1,1
-2026-12,FY27,Madhya Pradesh,Ather,917,1
-2026-12,FY27,Madhya Pradesh,BGauss,109,1
-2026-12,FY27,Madhya Pradesh,Bajaj,2307,1
+2026-12,FY27,Madhya Pradesh,Ather,964,1
+2026-12,FY27,Madhya Pradesh,BGauss,111,1
+2026-12,FY27,Madhya Pradesh,Bajaj,2384,1
 2026-12,FY27,Madhya Pradesh,E-Sprinto,26,1
-2026-12,FY27,Madhya Pradesh,Greaves (Ampere),117,1
-2026-12,FY27,Madhya Pradesh,Hero (Vida),1140,1
-2026-12,FY27,Madhya Pradesh,Honda,50,1
-2026-12,FY27,Madhya Pradesh,Kinetic (DX),29,1
+2026-12,FY27,Madhya Pradesh,Greaves (Ampere),123,1
+2026-12,FY27,Madhya Pradesh,Hero (Vida),1213,1
+2026-12,FY27,Madhya Pradesh,Honda,52,1
+2026-12,FY27,Madhya Pradesh,Kinetic (DX),33,1
 2026-12,FY27,Madhya Pradesh,Kinetic Green,21,1
 2026-12,FY27,Madhya Pradesh,Komaki,24,1
-2026-12,FY27,Madhya Pradesh,Lectrix,48,1
+2026-12,FY27,Madhya Pradesh,Lectrix,50,1
+2026-12,FY27,Madhya Pradesh,Motovolt,3,1
 2026-12,FY27,Madhya Pradesh,Oben,52,1
-2026-12,FY27,Madhya Pradesh,Ola Electric,290,1
-2026-12,FY27,Madhya Pradesh,Others,17,1
-2026-12,FY27,Madhya Pradesh,Pure EV,15,1
-2026-12,FY27,Madhya Pradesh,Revolt,101,1
-2026-12,FY27,Madhya Pradesh,River,46,1
+2026-12,FY27,Madhya Pradesh,Ola Electric,299,1
+2026-12,FY27,Madhya Pradesh,Others,18,1
+2026-12,FY27,Madhya Pradesh,Pure EV,16,1
+2026-12,FY27,Madhya Pradesh,Revolt,102,1
+2026-12,FY27,Madhya Pradesh,River,47,1
 2026-12,FY27,Madhya Pradesh,Simple Energy,4,1
 2026-12,FY27,Madhya Pradesh,Suzuki,17,1
-2026-12,FY27,Madhya Pradesh,TVS,2523,1
+2026-12,FY27,Madhya Pradesh,TVS,2617,1
 2026-12,FY27,Madhya Pradesh,Ultraviolette,3,1
 2026-12,FY27,Madhya Pradesh,Yamaha,5,1
-2026-12,FY27,Maharashtra,Ather,2285,1
-2026-12,FY27,Maharashtra,BGauss,990,1
-2026-12,FY27,Maharashtra,Bajaj,6797,1
+2026-12,FY27,Maharashtra,Ather,2424,1
+2026-12,FY27,Maharashtra,BGauss,1030,1
+2026-12,FY27,Maharashtra,Bajaj,7177,1
 2026-12,FY27,Maharashtra,Benling,1,1
-2026-12,FY27,Maharashtra,Bounce,40,1
-2026-12,FY27,Maharashtra,Greaves (Ampere),211,1
-2026-12,FY27,Maharashtra,Hero (Vida),1737,1
-2026-12,FY27,Maharashtra,Honda,46,1
+2026-12,FY27,Maharashtra,Bounce,141,1
+2026-12,FY27,Maharashtra,Greaves (Ampere),229,1
+2026-12,FY27,Maharashtra,Hero (Vida),1794,1
+2026-12,FY27,Maharashtra,Honda,48,1
 2026-12,FY27,Maharashtra,Jitendra EV,26,1
 2026-12,FY27,Maharashtra,Joy e-bike (Wardwizard),5,1
-2026-12,FY27,Maharashtra,Kinetic (DX),43,1
-2026-12,FY27,Maharashtra,Kinetic Green,18,1
-2026-12,FY27,Maharashtra,Komaki,27,1
+2026-12,FY27,Maharashtra,Kinetic (DX),44,1
+2026-12,FY27,Maharashtra,Kinetic Green,25,1
+2026-12,FY27,Maharashtra,Komaki,28,1
 2026-12,FY27,Maharashtra,Lectrix,46,1
 2026-12,FY27,Maharashtra,Motovolt,196,1
-2026-12,FY27,Maharashtra,Oben,108,1
-2026-12,FY27,Maharashtra,Ola Electric,580,1
-2026-12,FY27,Maharashtra,Others,424,1
+2026-12,FY27,Maharashtra,Oben,110,1
+2026-12,FY27,Maharashtra,Ola Electric,600,1
+2026-12,FY27,Maharashtra,Others,425,1
 2026-12,FY27,Maharashtra,Pure EV,5,1
-2026-12,FY27,Maharashtra,Revolt,123,1
-2026-12,FY27,Maharashtra,River,249,1
-2026-12,FY27,Maharashtra,Simple Energy,62,1
-2026-12,FY27,Maharashtra,Suzuki,87,1
-2026-12,FY27,Maharashtra,TVS,4094,1
-2026-12,FY27,Maharashtra,Ultraviolette,49,1
+2026-12,FY27,Maharashtra,Revolt,126,1
+2026-12,FY27,Maharashtra,River,257,1
+2026-12,FY27,Maharashtra,Simple Energy,65,1
+2026-12,FY27,Maharashtra,Suzuki,93,1
+2026-12,FY27,Maharashtra,TVS,4269,1
+2026-12,FY27,Maharashtra,Ultraviolette,55,1
 2026-12,FY27,Maharashtra,Yamaha,14,1
 2026-12,FY27,Manipur,Ather,6,1
-2026-12,FY27,Manipur,Bajaj,31,1
+2026-12,FY27,Manipur,Bajaj,34,1
 2026-12,FY27,Manipur,Greaves (Ampere),3,1
 2026-12,FY27,Manipur,Hero (Vida),1,1
-2026-12,FY27,Manipur,Okinawa,1,1
+2026-12,FY27,Manipur,Okinawa,3,1
 2026-12,FY27,Manipur,Others,11,1
-2026-12,FY27,Manipur,TVS,44,1
+2026-12,FY27,Manipur,TVS,47,1
 2026-12,FY27,Meghalaya,TVS,3,1
 2026-12,FY27,Mizoram,Ather,27,1
-2026-12,FY27,Mizoram,Bajaj,51,1
+2026-12,FY27,Mizoram,Bajaj,61,1
 2026-12,FY27,Mizoram,Ola Electric,1,1
 2026-12,FY27,Mizoram,Others,1,1
 2026-12,FY27,Mizoram,Simple Energy,13,1
 2026-12,FY27,Mizoram,TVS,3,1
 2026-12,FY27,Mizoram,Ultraviolette,3,1
 2026-12,FY27,Mizoram,Yamaha,7,1
-2026-12,FY27,Odisha,Ather,1045,1
-2026-12,FY27,Odisha,BGauss,60,1
-2026-12,FY27,Odisha,Bajaj,1261,1
-2026-12,FY27,Odisha,Greaves (Ampere),424,1
-2026-12,FY27,Odisha,Hero (Vida),2331,1
-2026-12,FY27,Odisha,Honda,95,1
-2026-12,FY27,Odisha,Kinetic (DX),9,1
+2026-12,FY27,Odisha,Ather,1170,1
+2026-12,FY27,Odisha,BGauss,61,1
+2026-12,FY27,Odisha,Bajaj,1383,1
+2026-12,FY27,Odisha,Greaves (Ampere),472,1
+2026-12,FY27,Odisha,Hero (Vida),2480,1
+2026-12,FY27,Odisha,Honda,106,1
+2026-12,FY27,Odisha,Kinetic (DX),10,1
 2026-12,FY27,Odisha,Kinetic Green,5,1
-2026-12,FY27,Odisha,Lectrix,57,1
-2026-12,FY27,Odisha,Oben,30,1
+2026-12,FY27,Odisha,Lectrix,63,1
+2026-12,FY27,Odisha,Oben,31,1
 2026-12,FY27,Odisha,Okinawa,13,1
-2026-12,FY27,Odisha,Ola Electric,161,1
+2026-12,FY27,Odisha,Ola Electric,168,1
 2026-12,FY27,Odisha,Others,10,1
 2026-12,FY27,Odisha,Pure EV,1,1
-2026-12,FY27,Odisha,Quantum,5,1
+2026-12,FY27,Odisha,Quantum,6,1
 2026-12,FY27,Odisha,Revolt,19,1
 2026-12,FY27,Odisha,River,28,1
 2026-12,FY27,Odisha,Simple Energy,28,1
-2026-12,FY27,Odisha,Suzuki,24,1
-2026-12,FY27,Odisha,TVS,1881,1
-2026-12,FY27,Odisha,Ultraviolette,7,1
-2026-12,FY27,Odisha,Yamaha,24,1
-2026-12,FY27,Puducherry,Ather,53,1
-2026-12,FY27,Puducherry,BGauss,18,1
+2026-12,FY27,Odisha,Suzuki,28,1
+2026-12,FY27,Odisha,TVS,2026,1
+2026-12,FY27,Odisha,Ultraviolette,8,1
+2026-12,FY27,Odisha,Yamaha,26,1
+2026-12,FY27,Puducherry,Ather,54,1
+2026-12,FY27,Puducherry,BGauss,19,1
 2026-12,FY27,Puducherry,Bajaj,55,1
 2026-12,FY27,Puducherry,Greaves (Ampere),8,1
-2026-12,FY27,Puducherry,Hero (Vida),57,1
+2026-12,FY27,Puducherry,Hero (Vida),59,1
 2026-12,FY27,Puducherry,Lectrix,3,1
 2026-12,FY27,Puducherry,Oben,1,1
 2026-12,FY27,Puducherry,Others,2,1
 2026-12,FY27,Puducherry,Pure EV,5,1
 2026-12,FY27,Puducherry,Quantum,1,1
-2026-12,FY27,Puducherry,River,23,1
+2026-12,FY27,Puducherry,River,26,1
 2026-12,FY27,Puducherry,Simple Energy,9,1
-2026-12,FY27,Puducherry,Suzuki,4,1
-2026-12,FY27,Puducherry,TVS,166,1
-2026-12,FY27,Punjab,Ather,289,1
-2026-12,FY27,Punjab,Bajaj,696,1
-2026-12,FY27,Punjab,Greaves (Ampere),46,1
-2026-12,FY27,Punjab,Hero (Vida),126,1
+2026-12,FY27,Puducherry,Suzuki,6,1
+2026-12,FY27,Puducherry,TVS,179,1
+2026-12,FY27,Punjab,Ather,320,1
+2026-12,FY27,Punjab,Bajaj,727,1
+2026-12,FY27,Punjab,Greaves (Ampere),48,1
+2026-12,FY27,Punjab,Hero (Vida),130,1
 2026-12,FY27,Punjab,Honda,23,1
 2026-12,FY27,Punjab,Oben,4,1
 2026-12,FY27,Punjab,Ola Electric,146,1
 2026-12,FY27,Punjab,Others,4,1
-2026-12,FY27,Punjab,TVS,690,1
+2026-12,FY27,Punjab,TVS,724,1
 2026-12,FY27,Punjab,Yamaha,2,1
-2026-12,FY27,Rajasthan,Ather,1613,1
-2026-12,FY27,Rajasthan,BGauss,266,1
-2026-12,FY27,Rajasthan,Bajaj,1545,1
-2026-12,FY27,Rajasthan,Greaves (Ampere),173,1
-2026-12,FY27,Rajasthan,Hero (Vida),1142,1
-2026-12,FY27,Rajasthan,Honda,38,1
+2026-12,FY27,Rajasthan,Ather,1674,1
+2026-12,FY27,Rajasthan,BGauss,269,1
+2026-12,FY27,Rajasthan,Bajaj,1564,1
+2026-12,FY27,Rajasthan,Greaves (Ampere),174,1
+2026-12,FY27,Rajasthan,Hero (Vida),1163,1
+2026-12,FY27,Rajasthan,Honda,39,1
 2026-12,FY27,Rajasthan,Jitendra EV,5,1
 2026-12,FY27,Rajasthan,Joy e-bike (Wardwizard),18,1
 2026-12,FY27,Rajasthan,Kinetic (DX),28,1
 2026-12,FY27,Rajasthan,Kinetic Green,5,1
 2026-12,FY27,Rajasthan,Komaki,29,1
-2026-12,FY27,Rajasthan,Lectrix,90,1
+2026-12,FY27,Rajasthan,Lectrix,98,1
 2026-12,FY27,Rajasthan,Motovolt,8,1
-2026-12,FY27,Rajasthan,Oben,113,1
+2026-12,FY27,Rajasthan,Oben,116,1
 2026-12,FY27,Rajasthan,Okinawa,31,1
-2026-12,FY27,Rajasthan,Ola Electric,372,1
-2026-12,FY27,Rajasthan,Others,96,1
+2026-12,FY27,Rajasthan,Ola Electric,387,1
+2026-12,FY27,Rajasthan,Others,97,1
 2026-12,FY27,Rajasthan,Pure EV,3,1
-2026-12,FY27,Rajasthan,Revolt,105,1
-2026-12,FY27,Rajasthan,River,117,1
-2026-12,FY27,Rajasthan,Simple Energy,13,1
+2026-12,FY27,Rajasthan,Quantum,1,1
+2026-12,FY27,Rajasthan,Revolt,107,1
+2026-12,FY27,Rajasthan,River,122,1
+2026-12,FY27,Rajasthan,Simple Energy,17,1
 2026-12,FY27,Rajasthan,Suzuki,20,1
-2026-12,FY27,Rajasthan,TVS,2433,1
+2026-12,FY27,Rajasthan,TVS,2548,1
 2026-12,FY27,Rajasthan,Ultraviolette,3,1
 2026-12,FY27,Rajasthan,Yamaha,1,1
-2026-12,FY27,Tamil Nadu,Ather,1864,1
-2026-12,FY27,Tamil Nadu,BGauss,607,1
-2026-12,FY27,Tamil Nadu,Bajaj,1519,1
+2026-12,FY27,Tamil Nadu,Ather,2078,1
+2026-12,FY27,Tamil Nadu,BGauss,674,1
+2026-12,FY27,Tamil Nadu,Bajaj,1662,1
 2026-12,FY27,Tamil Nadu,Bounce,8,1
 2026-12,FY27,Tamil Nadu,E-Sprinto,1,1
-2026-12,FY27,Tamil Nadu,Greaves (Ampere),1635,1
-2026-12,FY27,Tamil Nadu,Hero (Vida),671,1
-2026-12,FY27,Tamil Nadu,Honda,15,1
+2026-12,FY27,Tamil Nadu,Greaves (Ampere),1822,1
+2026-12,FY27,Tamil Nadu,Hero (Vida),718,1
+2026-12,FY27,Tamil Nadu,Honda,16,1
 2026-12,FY27,Tamil Nadu,Jitendra EV,3,1
 2026-12,FY27,Tamil Nadu,Joy e-bike (Wardwizard),1,1
-2026-12,FY27,Tamil Nadu,Kinetic (DX),24,1
-2026-12,FY27,Tamil Nadu,Kinetic Green,96,1
-2026-12,FY27,Tamil Nadu,Komaki,49,1
-2026-12,FY27,Tamil Nadu,Lectrix,94,1
-2026-12,FY27,Tamil Nadu,Motovolt,566,1
-2026-12,FY27,Tamil Nadu,Oben,48,1
+2026-12,FY27,Tamil Nadu,Kinetic (DX),26,1
+2026-12,FY27,Tamil Nadu,Kinetic Green,102,1
+2026-12,FY27,Tamil Nadu,Komaki,54,1
+2026-12,FY27,Tamil Nadu,Lectrix,99,1
+2026-12,FY27,Tamil Nadu,Motovolt,597,1
+2026-12,FY27,Tamil Nadu,Oben,50,1
 2026-12,FY27,Tamil Nadu,Okinawa,12,1
-2026-12,FY27,Tamil Nadu,Ola Electric,482,1
-2026-12,FY27,Tamil Nadu,Others,206,1
+2026-12,FY27,Tamil Nadu,Ola Electric,548,1
+2026-12,FY27,Tamil Nadu,Others,232,1
 2026-12,FY27,Tamil Nadu,Pure EV,16,1
-2026-12,FY27,Tamil Nadu,Quantum,277,1
-2026-12,FY27,Tamil Nadu,Revolt,18,1
-2026-12,FY27,Tamil Nadu,River,430,1
-2026-12,FY27,Tamil Nadu,Simple Energy,153,1
-2026-12,FY27,Tamil Nadu,Suzuki,92,1
-2026-12,FY27,Tamil Nadu,TVS,4303,1
-2026-12,FY27,Tamil Nadu,Ultraviolette,14,1
+2026-12,FY27,Tamil Nadu,Quantum,299,1
+2026-12,FY27,Tamil Nadu,Revolt,19,1
+2026-12,FY27,Tamil Nadu,River,481,1
+2026-12,FY27,Tamil Nadu,Simple Energy,162,1
+2026-12,FY27,Tamil Nadu,Suzuki,101,1
+2026-12,FY27,Tamil Nadu,TVS,4687,1
+2026-12,FY27,Tamil Nadu,Ultraviolette,20,1
 2026-12,FY27,Tamil Nadu,Yamaha,33,1
-2026-12,FY27,Telangana,Ather,1219,1
-2026-12,FY27,Telangana,BGauss,317,1
-2026-12,FY27,Telangana,Bajaj,1589,1
-2026-12,FY27,Telangana,Greaves (Ampere),182,1
-2026-12,FY27,Telangana,Hero (Vida),698,1
-2026-12,FY27,Telangana,Honda,18,1
-2026-12,FY27,Telangana,Kinetic (DX),66,1
+2026-12,FY27,Telangana,Ather,1268,1
+2026-12,FY27,Telangana,BGauss,365,1
+2026-12,FY27,Telangana,Bajaj,1662,1
+2026-12,FY27,Telangana,Greaves (Ampere),186,1
+2026-12,FY27,Telangana,Hero (Vida),728,1
+2026-12,FY27,Telangana,Honda,20,1
+2026-12,FY27,Telangana,Kinetic (DX),69,1
 2026-12,FY27,Telangana,Kinetic Green,3,1
-2026-12,FY27,Telangana,Komaki,9,1
+2026-12,FY27,Telangana,Komaki,13,1
 2026-12,FY27,Telangana,Lectrix,14,1
 2026-12,FY27,Telangana,Motovolt,179,1
-2026-12,FY27,Telangana,Oben,84,1
-2026-12,FY27,Telangana,Ola Electric,96,1
-2026-12,FY27,Telangana,Others,54,1
+2026-12,FY27,Telangana,Oben,89,1
+2026-12,FY27,Telangana,Ola Electric,97,1
+2026-12,FY27,Telangana,Others,57,1
 2026-12,FY27,Telangana,Pure EV,2,1
 2026-12,FY27,Telangana,Quantum,8,1
 2026-12,FY27,Telangana,Revolt,29,1
-2026-12,FY27,Telangana,River,670,1
-2026-12,FY27,Telangana,Simple Energy,89,1
-2026-12,FY27,Telangana,Suzuki,46,1
-2026-12,FY27,Telangana,TVS,1943,1
+2026-12,FY27,Telangana,River,706,1
+2026-12,FY27,Telangana,Simple Energy,94,1
+2026-12,FY27,Telangana,Suzuki,48,1
+2026-12,FY27,Telangana,TVS,2067,1
 2026-12,FY27,Telangana,Ultraviolette,39,1
 2026-12,FY27,Telangana,Yamaha,4,1
 2026-12,FY27,Tripura,Ather,8,1
@@ -26428,59 +26432,60 @@ month,fy,state,oem,units,partial
 2026-12,FY27,Tripura,Greaves (Ampere),3,1
 2026-12,FY27,Tripura,Hero (Vida),4,1
 2026-12,FY27,Tripura,TVS,3,1
-2026-12,FY27,Uttar Pradesh,Ather,1467,1
-2026-12,FY27,Uttar Pradesh,BGauss,138,1
-2026-12,FY27,Uttar Pradesh,Bajaj,2437,1
-2026-12,FY27,Uttar Pradesh,Greaves (Ampere),281,1
-2026-12,FY27,Uttar Pradesh,Hero (Vida),1293,1
-2026-12,FY27,Uttar Pradesh,Honda,132,1
-2026-12,FY27,Uttar Pradesh,Joy e-bike (Wardwizard),4,1
+2026-12,FY27,Uttar Pradesh,Ather,1514,1
+2026-12,FY27,Uttar Pradesh,BGauss,141,1
+2026-12,FY27,Uttar Pradesh,Bajaj,2571,1
+2026-12,FY27,Uttar Pradesh,Greaves (Ampere),303,1
+2026-12,FY27,Uttar Pradesh,Hero (Vida),1360,1
+2026-12,FY27,Uttar Pradesh,Honda,135,1
+2026-12,FY27,Uttar Pradesh,Joy e-bike (Wardwizard),5,1
 2026-12,FY27,Uttar Pradesh,Kinetic (DX),34,1
-2026-12,FY27,Uttar Pradesh,Kinetic Green,49,1
-2026-12,FY27,Uttar Pradesh,Komaki,27,1
-2026-12,FY27,Uttar Pradesh,Lectrix,164,1
+2026-12,FY27,Uttar Pradesh,Kinetic Green,52,1
+2026-12,FY27,Uttar Pradesh,Komaki,29,1
+2026-12,FY27,Uttar Pradesh,Lectrix,177,1
 2026-12,FY27,Uttar Pradesh,Motovolt,1,1
-2026-12,FY27,Uttar Pradesh,Oben,53,1
+2026-12,FY27,Uttar Pradesh,Oben,57,1
 2026-12,FY27,Uttar Pradesh,Okinawa,5,1
-2026-12,FY27,Uttar Pradesh,Ola Electric,594,1
-2026-12,FY27,Uttar Pradesh,Others,65,1
+2026-12,FY27,Uttar Pradesh,Ola Electric,622,1
+2026-12,FY27,Uttar Pradesh,Others,71,1
 2026-12,FY27,Uttar Pradesh,Pure EV,10,1
-2026-12,FY27,Uttar Pradesh,Revolt,96,1
-2026-12,FY27,Uttar Pradesh,River,40,1
+2026-12,FY27,Uttar Pradesh,Revolt,97,1
+2026-12,FY27,Uttar Pradesh,River,41,1
 2026-12,FY27,Uttar Pradesh,Simple Energy,14,1
 2026-12,FY27,Uttar Pradesh,Suzuki,10,1
-2026-12,FY27,Uttar Pradesh,TVS,3331,1
-2026-12,FY27,Uttar Pradesh,Yamaha,5,1
-2026-12,FY27,Uttarakhand,Ather,186,1
+2026-12,FY27,Uttar Pradesh,TVS,3454,1
+2026-12,FY27,Uttar Pradesh,Yamaha,6,1
+2026-12,FY27,Uttarakhand,Ather,188,1
 2026-12,FY27,Uttarakhand,BGauss,32,1
 2026-12,FY27,Uttarakhand,Bajaj,132,1
-2026-12,FY27,Uttarakhand,Greaves (Ampere),23,1
-2026-12,FY27,Uttarakhand,Hero (Vida),148,1
+2026-12,FY27,Uttarakhand,Greaves (Ampere),24,1
+2026-12,FY27,Uttarakhand,Hero (Vida),150,1
 2026-12,FY27,Uttarakhand,Honda,15,1
 2026-12,FY27,Uttarakhand,Kinetic (DX),9,1
+2026-12,FY27,Uttarakhand,Kinetic Green,1,1
 2026-12,FY27,Uttarakhand,Komaki,3,1
-2026-12,FY27,Uttarakhand,Lectrix,9,1
+2026-12,FY27,Uttarakhand,Lectrix,10,1
 2026-12,FY27,Uttarakhand,Ola Electric,91,1
 2026-12,FY27,Uttarakhand,Others,4,1
 2026-12,FY27,Uttarakhand,Suzuki,3,1
-2026-12,FY27,Uttarakhand,TVS,134,1
-2026-12,FY27,West Bengal,Ather,277,1
-2026-12,FY27,West Bengal,BGauss,19,1
-2026-12,FY27,West Bengal,Bajaj,417,1
-2026-12,FY27,West Bengal,Greaves (Ampere),133,1
-2026-12,FY27,West Bengal,Hero (Vida),474,1
-2026-12,FY27,West Bengal,Honda,20,1
+2026-12,FY27,Uttarakhand,TVS,142,1
+2026-12,FY27,West Bengal,Ather,295,1
+2026-12,FY27,West Bengal,BGauss,20,1
+2026-12,FY27,West Bengal,Bajaj,438,1
+2026-12,FY27,West Bengal,Greaves (Ampere),139,1
+2026-12,FY27,West Bengal,Hero (Vida),508,1
+2026-12,FY27,West Bengal,Honda,21,1
 2026-12,FY27,West Bengal,Kinetic (DX),2,1
 2026-12,FY27,West Bengal,Kinetic Green,1,1
 2026-12,FY27,West Bengal,Komaki,13,1
 2026-12,FY27,West Bengal,Lectrix,7,1
 2026-12,FY27,West Bengal,Motovolt,9,1
 2026-12,FY27,West Bengal,Oben,16,1
-2026-12,FY27,West Bengal,Ola Electric,43,1
+2026-12,FY27,West Bengal,Ola Electric,47,1
 2026-12,FY27,West Bengal,Others,1,1
 2026-12,FY27,West Bengal,Revolt,22,1
 2026-12,FY27,West Bengal,Simple Energy,13,1
 2026-12,FY27,West Bengal,Suzuki,9,1
-2026-12,FY27,West Bengal,TVS,611,1
-2026-12,FY27,West Bengal,Ultraviolette,19,1
+2026-12,FY27,West Bengal,TVS,628,1
+2026-12,FY27,West Bengal,Ultraviolette,20,1
 2026-12,FY27,West Bengal,Yamaha,2,1
