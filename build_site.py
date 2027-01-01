@@ -4,6 +4,17 @@ import pathlib, re, shutil
 root = pathlib.Path(__file__).parent
 page = (root / "dashboard_page.html").read_text()
 page = page.replace('<meta name="dash-one-writer">\n', "")
+
+# Period dropdown labels: derive the latest complete month from the data, so the labels move with every refresh
+import csv as _csv
+_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+_rows = [r for r in _csv.DictReader(open(root / "data" / "monthly.csv")) if r["partial"] != "1"]
+_last = max(r["month"] for r in _rows)
+_y, _m = int(_last[:4]), int(_last[5:7])
+_fy = _y + 1 if _m >= 4 else _y
+_fy_lbl = f"FY{_fy % 100:02d} to date · Apr–{_MON[_m-1]} {_y}" if _m != 3 else f"FY{_fy % 100:02d} · Apr {_y-1} – Mar {_y}"
+page = re.sub(r'(<option value="FY\d\d">)FY\d\d to date · Apr–\w+ \d{4}(</option>)', lambda mo: mo.group(1) + _fy_lbl + mo.group(2), page, count=1)
+page = re.sub(r'(<option value="ALL">All months · Apr 2021 – )\w+ \d{4}(</option>)', lambda mo: mo.group(1) + f"{_MON[_m-1]} {_y}" + mo.group(2), page, count=1)
 style = re.search(r"<style>(.*?)</style>", page, re.S).group(1)
 script = re.search(r"<script>(.*)</script>", page, re.S).group(1)
 body = re.sub(r"<style>.*?</style>|<script>.*</script>", "", page, flags=re.S).strip()
